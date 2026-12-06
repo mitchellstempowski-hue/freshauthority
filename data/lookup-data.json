@@ -8,7 +8,7 @@
  },
  "states": {
   "AK": {
-   "lapses30d": 1,
+   "lapses30d": 0,
    "last30": 2,
    "last7": 1,
    "name": "Alaska",
@@ -49,11 +49,11 @@
    "yesterday": 0
   },
   "AL": {
-   "lapses30d": 29,
+   "lapses30d": 27,
    "last30": 72,
    "last7": 15,
    "name": "Alabama",
-   "renewals60d": 78,
+   "renewals60d": 77,
    "sample": [
     {
      "cargo": "General Freight",
@@ -132,7 +132,7 @@
    "yesterday": 1
   },
   "AR": {
-   "lapses30d": 17,
+   "lapses30d": 23,
    "last30": 29,
    "last7": 10,
    "name": "Arkansas",
@@ -215,11 +215,11 @@
    "yesterday": 0
   },
   "AZ": {
-   "lapses30d": 44,
+   "lapses30d": 31,
    "last30": 111,
    "last7": 29,
    "name": "Arizona",
-   "renewals60d": 134,
+   "renewals60d": 133,
    "sample": [
     {
      "cargo": "General Freight; Logs/Poles/Beams; Building Materials; Machinery (Large); Construction; Other",
@@ -298,11 +298,11 @@
    "yesterday": 6
   },
   "CA": {
-   "lapses30d": 209,
+   "lapses30d": 230,
    "last30": 496,
    "last7": 129,
    "name": "California",
-   "renewals60d": 1408,
+   "renewals60d": 1404,
    "sample": [
     {
      "cargo": "General Freight; Fresh Produce; Meat; Refrigerated Food; Beverages; Farm Supplies",
@@ -381,11 +381,11 @@
    "yesterday": 9
   },
   "CO": {
-   "lapses30d": 25,
+   "lapses30d": 30,
    "last30": 73,
    "last7": 12,
    "name": "Colorado",
-   "renewals60d": 102,
+   "renewals60d": 101,
    "sample": [
     {
      "cargo": "General Freight; Other",
@@ -464,7 +464,7 @@
    "yesterday": 1
   },
   "CT": {
-   "lapses30d": 10,
+   "lapses30d": 13,
    "last30": 61,
    "last7": 12,
    "name": "Connecticut",
@@ -630,7 +630,7 @@
    "yesterday": 1
   },
   "FL": {
-   "lapses30d": 157,
+   "lapses30d": 179,
    "last30": 367,
    "last7": 91,
    "name": "Florida",
@@ -713,11 +713,11 @@
    "yesterday": 6
   },
   "GA": {
-   "lapses30d": 72,
+   "lapses30d": 77,
    "last30": 209,
    "last7": 47,
    "name": "Georgia",
-   "renewals60d": 245,
+   "renewals60d": 243,
    "sample": [
     {
      "cargo": "General Freight",
@@ -823,7 +823,7 @@
    "yesterday": 0
   },
   "IA": {
-   "lapses30d": 14,
+   "lapses30d": 15,
    "last30": 52,
    "last7": 12,
    "name": "Iowa",
@@ -989,11 +989,11 @@
    "yesterday": 0
   },
   "IL": {
-   "lapses30d": 78,
+   "lapses30d": 75,
    "last30": 350,
    "last7": 84,
    "name": "Illinois",
-   "renewals60d": 578,
+   "renewals60d": 575,
    "sample": [
     {
      "cargo": "General Freight",
@@ -1072,11 +1072,11 @@
    "yesterday": 10
   },
   "IN": {
-   "lapses30d": 48,
+   "lapses30d": 43,
    "last30": 138,
    "last7": 40,
    "name": "Indiana",
-   "renewals60d": 219,
+   "renewals60d": 218,
    "sample": [
     {
      "cargo": "Drive/Tow Vehicles",
@@ -1155,7 +1155,7 @@
    "yesterday": 4
   },
   "KS": {
-   "lapses30d": 10,
+   "lapses30d": 13,
    "last30": 34,
    "last7": 7,
    "name": "Kansas",
@@ -1238,7 +1238,7 @@
    "yesterday": 0
   },
   "KY": {
-   "lapses30d": 22,
+   "lapses30d": 21,
    "last30": 64,
    "last7": 16,
    "name": "Kentucky",
@@ -1321,7 +1321,7 @@
    "yesterday": 2
   },
   "LA": {
-   "lapses30d": 10,
+   "lapses30d": 9,
    "last30": 22,
    "last7": 2,
    "name": "Louisiana",
@@ -1404,7 +1404,7 @@
    "yesterday": 0
   },
   "MA": {
-   "lapses30d": 18,
+   "lapses30d": 22,
    "last30": 56,
    "last7": 14,
    "name": "Massachusetts",
@@ -1487,7 +1487,7 @@
    "yesterday": 0
   },
   "MD": {
-   "lapses30d": 42,
+   "lapses30d": 36,
    "last30": 98,
    "last7": 35,
    "name": "Maryland",
@@ -1570,7 +1570,7 @@
    "yesterday": 2
   },
   "ME": {
-   "lapses30d": 1,
+   "lapses30d": 3,
    "last30": 9,
    "last7": 0,
    "name": "Maine",
@@ -1653,11 +1653,11 @@
    "yesterday": 0
   },
   "MI": {
-   "lapses30d": 36,
+   "lapses30d": 35,
    "last30": 122,
    "last7": 24,
    "name": "Michigan",
-   "renewals60d": 158,
+   "renewals60d": 159,
    "sample": [
     {
      "cargo": "General Freight; Motor Vehicles; Drive/Tow Vehicles; Intermodal Containers",
@@ -1736,11 +1736,11 @@
    "yesterday": 4
   },
   "MN": {
-   "lapses30d": 28,
+   "lapses30d": 29,
    "last30": 116,
    "last7": 32,
    "name": "Minnesota",
-   "renewals60d": 157,
+   "renewals60d": 156,
    "sample": [
     {
      "cargo": "General Freight",
@@ -1819,11 +1819,11 @@
    "yesterday": 2
   },
   "MO": {
-   "lapses30d": 19,
+   "lapses30d": 22,
    "last30": 77,
    "last7": 19,
    "name": "Missouri",
-   "renewals60d": 126,
+   "renewals60d": 127,
    "sample": [
     {
      "cargo": "General Freight",
@@ -1902,11 +1902,11 @@
    "yesterday": 1
   },
   "MS": {
-   "lapses30d": 14,
+   "lapses30d": 17,
    "last30": 51,
    "last7": 16,
    "name": "Mississippi",
-   "renewals60d": 60,
+   "renewals60d": 61,
    "sample": [
     {
      "cargo": "Grain/Feed; Farm Supplies",
@@ -2068,11 +2068,11 @@
    "yesterday": 0
   },
   "NC": {
-   "lapses30d": 71,
+   "lapses30d": 70,
    "last30": 199,
    "last7": 51,
    "name": "North Carolina",
-   "renewals60d": 263,
+   "renewals60d": 262,
    "sample": [
     {
      "cargo": "General Freight; Other",
@@ -2151,7 +2151,7 @@
    "yesterday": 5
   },
   "ND": {
-   "lapses30d": 9,
+   "lapses30d": 7,
    "last30": 17,
    "last7": 6,
    "name": "North Dakota",
@@ -2234,7 +2234,7 @@
    "yesterday": 1
   },
   "NE": {
-   "lapses30d": 10,
+   "lapses30d": 9,
    "last30": 37,
    "last7": 17,
    "name": "Nebraska",
@@ -2317,7 +2317,7 @@
    "yesterday": 4
   },
   "NH": {
-   "lapses30d": 2,
+   "lapses30d": 3,
    "last30": 15,
    "last7": 5,
    "name": "New Hampshire",
@@ -2400,11 +2400,11 @@
    "yesterday": 0
   },
   "NJ": {
-   "lapses30d": 68,
+   "lapses30d": 67,
    "last30": 187,
    "last7": 40,
    "name": "New Jersey",
-   "renewals60d": 209,
+   "renewals60d": 207,
    "sample": [
     {
      "cargo": "General Freight",
@@ -2566,7 +2566,7 @@
    "yesterday": 0
   },
   "NV": {
-   "lapses30d": 17,
+   "lapses30d": 18,
    "last30": 45,
    "last7": 8,
    "name": "Nevada",
@@ -2649,7 +2649,7 @@
    "yesterday": 0
   },
   "NY": {
-   "lapses30d": 28,
+   "lapses30d": 32,
    "last30": 66,
    "last7": 16,
    "name": "New York",
@@ -2732,11 +2732,11 @@
    "yesterday": 1
   },
   "OH": {
-   "lapses30d": 69,
+   "lapses30d": 68,
    "last30": 308,
    "last7": 87,
    "name": "Ohio",
-   "renewals60d": 420,
+   "renewals60d": 418,
    "sample": [
     {
      "cargo": "General Freight",
@@ -2815,11 +2815,11 @@
    "yesterday": 11
   },
   "OK": {
-   "lapses30d": 29,
+   "lapses30d": 28,
    "last30": 49,
    "last7": 11,
    "name": "Oklahoma",
-   "renewals60d": 69,
+   "renewals60d": 70,
    "sample": [
     {
      "cargo": "General Freight; Other",
@@ -2898,7 +2898,7 @@
    "yesterday": 1
   },
   "OR": {
-   "lapses30d": 16,
+   "lapses30d": 14,
    "last30": 38,
    "last7": 10,
    "name": "Oregon",
@@ -2981,11 +2981,11 @@
    "yesterday": 2
   },
   "PA": {
-   "lapses30d": 64,
+   "lapses30d": 79,
    "last30": 281,
    "last7": 71,
    "name": "Pennsylvania",
-   "renewals60d": 389,
+   "renewals60d": 390,
    "sample": [
     {
      "cargo": "Motor Vehicles",
@@ -3147,11 +3147,11 @@
    "yesterday": 1
   },
   "SC": {
-   "lapses30d": 23,
+   "lapses30d": 30,
    "last30": 88,
    "last7": 26,
    "name": "South Carolina",
-   "renewals60d": 98,
+   "renewals60d": 97,
    "sample": [
     {
      "cargo": "General Freight; Household Goods",
@@ -3230,7 +3230,7 @@
    "yesterday": 3
   },
   "SD": {
-   "lapses30d": 5,
+   "lapses30d": 6,
    "last30": 12,
    "last7": 1,
    "name": "South Dakota",
@@ -3313,11 +3313,11 @@
    "yesterday": 0
   },
   "TN": {
-   "lapses30d": 42,
+   "lapses30d": 43,
    "last30": 123,
    "last7": 36,
    "name": "Tennessee",
-   "renewals60d": 117,
+   "renewals60d": 115,
    "sample": [
     {
      "cargo": "General Freight; Meat; Refrigerated Food",
@@ -3396,11 +3396,11 @@
    "yesterday": 1
   },
   "TX": {
-   "lapses30d": 208,
+   "lapses30d": 242,
    "last30": 629,
    "last7": 158,
    "name": "Texas",
-   "renewals60d": 1105,
+   "renewals60d": 1100,
    "sample": [
     {
      "cargo": "Machinery (Large); Oilfield Equipment",
@@ -3479,7 +3479,7 @@
    "yesterday": 14
   },
   "UT": {
-   "lapses30d": 11,
+   "lapses30d": 14,
    "last30": 46,
    "last7": 19,
    "name": "Utah",
@@ -3562,7 +3562,7 @@
    "yesterday": 1
   },
   "VA": {
-   "lapses30d": 44,
+   "lapses30d": 39,
    "last30": 89,
    "last7": 22,
    "name": "Virginia",
@@ -3690,7 +3690,7 @@
    "last30": 85,
    "last7": 19,
    "name": "Washington",
-   "renewals60d": 150,
+   "renewals60d": 151,
    "sample": [
     {
      "cargo": "General Freight; Intermodal Containers",
@@ -3769,7 +3769,7 @@
    "yesterday": 2
   },
   "WI": {
-   "lapses30d": 16,
+   "lapses30d": 17,
    "last30": 57,
    "last7": 22,
    "name": "Wisconsin",
@@ -3852,7 +3852,7 @@
    "yesterday": 1
   },
   "WV": {
-   "lapses30d": 4,
+   "lapses30d": 5,
    "last30": 9,
    "last7": 3,
    "name": "West Virginia",
@@ -3935,7 +3935,7 @@
    "yesterday": 0
   },
   "WY": {
-   "lapses30d": 9,
+   "lapses30d": 10,
    "last30": 16,
    "last7": 5,
    "name": "Wyoming",
