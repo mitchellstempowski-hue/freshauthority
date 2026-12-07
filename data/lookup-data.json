@@ -1,10 +1,10 @@
 {
- "file_date": "2026-12-05",
- "file_date_long": "December 5, 2026",
+ "file_date": "2026-12-06",
+ "file_date_long": "December 6, 2026",
  "national": {
-  "last30": 5108,
-  "last7": 1309,
-  "yesterday": 119
+  "last30": 4973,
+  "last7": 1313,
+  "yesterday": 77
  },
  "states": {
   "AK": {
@@ -12,7 +12,7 @@
    "last30": 2,
    "last7": 1,
    "name": "Alaska",
-   "renewals60d": 2,
+   "renewals60d": 1,
    "sample": [
     {
      "cargo": "General Freight; Motor Vehicles",
@@ -49,12 +49,22 @@
    "yesterday": 0
   },
   "AL": {
-   "lapses30d": 27,
-   "last30": 72,
-   "last7": 15,
+   "lapses30d": 13,
+   "last30": 69,
+   "last7": 16,
    "name": "Alabama",
    "renewals60d": 77,
    "sample": [
+    {
+     "cargo": "General Freight; Metal Sheets/Coils; Motor Vehicles; Logs/Poles/Beams; Building Materials; Machinery (Large); Oilfield Equipment; Dry Bulk; Utilities; Farm Supplies; Construction; Other",
+     "city": "Birmingham",
+     "email": "m\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 6, 2026",
+     "insurer": "PROGRESSIVE SPECIALTY INS. CO.",
+     "name": "HAMMER DOWN LOGISTICS LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-2323",
+     "trucks": "1"
+    },
     {
      "cargo": "General Freight",
      "city": "Mentone",
@@ -76,16 +86,6 @@
      "trucks": "1"
     },
     {
-     "cargo": "General Freight; Logs/Poles/Beams; Building Materials; Machinery (Large); Fresh Produce; Dry Bulk; Paper Products; Farm Supplies; Construction",
-     "city": "Lanett",
-     "email": "r\u2022\u2022\u2022@gmail.com",
-     "granted": "Dec 4, 2026",
-     "insurer": "PROGRESSIVE SPECIALTY INS. CO.",
-     "name": "ROGER PATTEN",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-7062",
-     "trucks": "3"
-    },
-    {
      "cargo": "General Freight",
      "city": "Birmingham",
      "email": "m\u2022\u2022\u2022@gmail.com",
@@ -96,14 +96,14 @@
      "trucks": "1"
     },
     {
-     "cargo": "General Freight",
-     "city": "Gulf Shores",
-     "email": "g\u2022\u2022\u2022@gmail.com",
-     "granted": "Dec 3, 2026",
-     "insurer": "GEiCO Marine Insurance Company",
-     "name": "Get IT Going Trucking LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-9191",
-     "trucks": "1"
+     "cargo": "General Freight; Logs/Poles/Beams; Building Materials; Machinery (Large); Fresh Produce; Dry Bulk; Paper Products; Farm Supplies; Construction",
+     "city": "Lanett",
+     "email": "r\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 4, 2026",
+     "insurer": "PROGRESSIVE SPECIALTY INS. CO.",
+     "name": "ROGER PATTEN",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-7062",
+     "trucks": "3"
     }
    ],
    "slug": "alabama",
@@ -121,52 +121,62 @@
      4
     ],
     [
-     "Bessemer",
+     "Tuscaloosa",
      4
     ],
     [
-     "Tuscaloosa",
-     4
+     "Bessemer",
+     3
     ]
    ],
    "yesterday": 1
   },
   "AR": {
-   "lapses30d": 23,
-   "last30": 29,
-   "last7": 10,
+   "lapses30d": 15,
+   "last30": 31,
+   "last7": 14,
    "name": "Arkansas",
-   "renewals60d": 49,
+   "renewals60d": 52,
    "sample": [
     {
-     "cargo": "General Freight; Other",
-     "city": "Pocahontas",
-     "email": "s\u2022\u2022\u2022@gmail.com",
-     "granted": "Dec 4, 2026",
+     "cargo": "General Freight",
+     "city": "West Fork",
+     "email": "c\u2022\u2022\u2022@clafreightsolutions.com",
+     "granted": "Dec 6, 2026",
      "insurer": "PROGRESSIVE NORTHWESTERN INS. CO.",
-     "name": "Speedbuggy Transport LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-2682",
-     "trucks": "3"
+     "name": "CLA FREIGHT SOLUTIONS LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-1947",
+     "trucks": "1"
     },
     {
-     "cargo": "Metal Sheets/Coils",
-     "city": "Star City",
-     "email": "p\u2022\u2022\u2022@gmail.com",
-     "granted": "Dec 4, 2026",
+     "cargo": "General Freight",
+     "city": "Harrison",
+     "email": "o\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 6, 2026",
      "insurer": "PROGRESSIVE NORTHWESTERN INS. CO.",
-     "name": "Patrick Koehn",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-4841",
-     "trucks": "2"
+     "name": "OLD IRON TRUCKING LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-5541",
+     "trucks": "1"
     },
     {
-     "cargo": "General Freight; Other",
-     "city": "Earle",
-     "email": "c\u2022\u2022\u2022@gmail.com",
-     "granted": "Dec 4, 2026",
+     "cargo": "General Freight",
+     "city": "Benton",
+     "email": "s\u2022\u2022\u2022@choosesanco.com",
+     "granted": "Dec 6, 2026",
      "insurer": "PROGRESSIVE NORTHWESTERN INS. CO.",
-     "name": "HOARD AND CHILDS TRANSPORT LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-4659",
-     "trucks": "0"
+     "name": "Sanco, LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-1114",
+     "trucks": "5"
+    },
+    {
+     "cargo": "General Freight",
+     "city": "Little Rock",
+     "email": "t\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 5, 2026",
+     "insurer": "Accredited Specialty Insurance Company",
+     "name": "Thomas III Solutions LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-3879",
+     "trucks": "1"
     },
     {
      "cargo": "Motor Vehicles",
@@ -177,23 +187,17 @@
      "name": "Brawley Enterprises LLC",
      "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-3851",
      "trucks": "23"
-    },
-    {
-     "cargo": "General Freight",
-     "city": "Bentonville",
-     "email": "m\u2022\u2022\u2022@gmail.com",
-     "granted": "Dec 4, 2026",
-     "insurer": "GEiCO Marine Insurance Company",
-     "name": "MCCRAY ENTERPRISES LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-2161",
-     "trucks": "1"
     }
    ],
    "slug": "arkansas",
    "top_cities": [
     [
      "Little Rock",
-     4
+     5
+    ],
+    [
+     "Harrison",
+     2
     ],
     [
      "Bentonville",
@@ -204,42 +208,48 @@
      2
     ],
     [
-     "North Little Rock",
-     2
-    ],
-    [
-     "Pocahontas",
+     "West Fork",
      1
     ]
    ],
-   "yesterday": 0
+   "yesterday": 3
   },
   "AZ": {
-   "lapses30d": 31,
-   "last30": 111,
+   "lapses30d": 26,
+   "last30": 105,
    "last7": 29,
    "name": "Arizona",
-   "renewals60d": 133,
+   "renewals60d": 132,
    "sample": [
     {
-     "cargo": "General Freight; Logs/Poles/Beams; Building Materials; Machinery (Large); Construction; Other",
-     "city": "San Tan Valley",
+     "cargo": "General Freight",
+     "city": "Surprise",
      "email": "o\u2022\u2022\u2022@gmail.com",
-     "granted": "Dec 5, 2026",
+     "granted": "Dec 6, 2026",
      "insurer": "UNITED FINANCIAL CASUALTY COMPANY",
-     "name": "ONE SHOT TRANSPORTATION LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-1200",
+     "name": "Optimal System Logistics LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-9119",
      "trucks": "1"
     },
     {
-     "cargo": "General Freight; Building Materials; Construction",
-     "city": "Tolleson",
-     "email": "t\u2022\u2022\u2022@gmail.com",
+     "cargo": "General Freight; Building Materials; Machinery (Large); Meat; Refrigerated Food; Beverages; Construction",
+     "city": "Phoenix",
+     "email": "z\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 6, 2026",
+     "insurer": "UNITED FINANCIAL CASUALTY COMPANY",
+     "name": "Zachary lawton Enterprise",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-8810",
+     "trucks": "3"
+    },
+    {
+     "cargo": "General Freight; Logs/Poles/Beams; Building Materials; Fresh Produce; Grain/Feed; Dry Bulk; Farm Supplies; Construction",
+     "city": "Queen Creek",
+     "email": "m\u2022\u2022\u2022@yahoo.com",
      "granted": "Dec 5, 2026",
-     "insurer": "MS Transverse Specialty Insurance Company",
-     "name": "DEVILINE TRUCKING LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-4181",
-     "trucks": "6"
+     "insurer": "UNITED FINANCIAL CASUALTY COMPANY",
+     "name": "MALDONADO TRUCKING LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-0676",
+     "trucks": "3"
     },
     {
      "cargo": "General Freight",
@@ -252,39 +262,29 @@
      "trucks": "1"
     },
     {
-     "cargo": "General Freight; Motor Vehicles; Drive/Tow Vehicles",
-     "city": "Phoenix",
-     "email": "c\u2022\u2022\u2022@gmail.com",
+     "cargo": "General Freight; Building Materials; Construction",
+     "city": "Tolleson",
+     "email": "t\u2022\u2022\u2022@gmail.com",
      "granted": "Dec 5, 2026",
-     "insurer": "UNITED FINANCIAL CASUALTY COMPANY",
-     "name": "ROCK SOLID LOGISTICS LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-6614",
-     "trucks": "1"
-    },
-    {
-     "cargo": "General Freight; Logs/Poles/Beams; Building Materials; Fresh Produce; Grain/Feed; Dry Bulk; Farm Supplies; Construction",
-     "city": "Queen Creek",
-     "email": "m\u2022\u2022\u2022@yahoo.com",
-     "granted": "Dec 5, 2026",
-     "insurer": "UNITED FINANCIAL CASUALTY COMPANY",
-     "name": "MALDONADO TRUCKING LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-0676",
-     "trucks": "3"
+     "insurer": "MS Transverse Specialty Insurance Company",
+     "name": "DEVILINE TRUCKING LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-4181",
+     "trucks": "6"
     }
    ],
    "slug": "arizona",
    "top_cities": [
     [
      "Phoenix",
-     24
-    ],
-    [
-     "Glendale",
-     12
+     23
     ],
     [
      "Tucson",
      10
+    ],
+    [
+     "Glendale",
+     9
     ],
     [
      "Surprise",
@@ -295,63 +295,63 @@
      4
     ]
    ],
-   "yesterday": 6
+   "yesterday": 2
   },
   "CA": {
-   "lapses30d": 230,
-   "last30": 496,
-   "last7": 129,
+   "lapses30d": 370,
+   "last30": 488,
+   "last7": 132,
    "name": "California",
-   "renewals60d": 1404,
+   "renewals60d": 1409,
    "sample": [
     {
-     "cargo": "General Freight; Fresh Produce; Meat; Refrigerated Food; Beverages; Farm Supplies",
-     "city": "King City",
-     "email": "t\u2022\u2022\u2022@yahoo.com",
-     "granted": "Dec 5, 2026",
-     "insurer": "NATIONAL TRANSPORTATION INSURANCE COMPANY RISK RETENTION GROUP, LLC",
-     "name": "DANIEL S LOPEZ",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-8617",
+     "cargo": "General Freight",
+     "city": "San Gabriel",
+     "email": "n\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 6, 2026",
+     "insurer": "Star Mutual RRG",
+     "name": "NORTHVALLEY TRANSPORTATION",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-0464",
+     "trucks": "2"
+    },
+    {
+     "cargo": "General Freight; Household Goods; Dry Bulk",
+     "city": "Perris",
+     "email": "e\u2022\u2022\u2022@yahoo.com",
+     "granted": "Dec 6, 2026",
+     "insurer": "UNITED FINANCIAL CASUALTY COMPANY",
+     "name": "YANEZ MONTEON INC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-1321",
      "trucks": "4"
     },
     {
-     "cargo": "General Freight",
-     "city": "Fresno",
-     "email": "J\u2022\u2022\u2022@GMAIL.COM",
-     "granted": "Dec 5, 2026",
-     "insurer": "A-One Commercial Insurance Risk Retention Group, Inc.",
-     "name": "JPD TRANSKING INC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-1252",
-     "trucks": "1"
-    },
-    {
-     "cargo": "Intermodal Containers",
-     "city": "Pomona",
-     "email": "z\u2022\u2022\u2022@gmail.com",
-     "granted": "Dec 5, 2026",
-     "insurer": "A-One Commercial Insurance Risk Retention Group, Inc.",
-     "name": "TYZ LOGISTICS INC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-8791",
-     "trucks": "1"
+     "cargo": "Passengers",
+     "city": "Escalon",
+     "email": "i\u2022\u2022\u2022@busloopusa.com",
+     "granted": "Dec 6, 2026",
+     "insurer": "Incline Casualty Company",
+     "name": "BUSLOOP",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-6691",
+     "trucks": "16"
     },
     {
      "cargo": "General Freight",
-     "city": "Madera",
-     "email": "n\u2022\u2022\u2022@gmail.com",
-     "granted": "Dec 5, 2026",
+     "city": "Los Angeles",
+     "email": "e\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 6, 2026",
+     "insurer": "Incline Americas Insurance Company",
+     "name": "EVENTUS MOVEMENT INC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-8078",
+     "trucks": "7"
+    },
+    {
+     "cargo": "General Freight",
+     "city": "Camarillo",
+     "email": "a\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 6, 2026",
      "insurer": "Southlake Specialty Insurance Company",
-     "name": "ENLIGHT EXPRESS INC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-9876",
-     "trucks": "1"
-    },
-    {
-     "cargo": "",
-     "city": "Manteca",
-     "email": "m\u2022\u2022\u2022@gmail.com",
-     "granted": "Dec 5, 2026",
-     "insurer": "Clear Blue Specialty Insurance Company",
-     "name": "MOUNT CARMEL TRANSPORT INC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-6263",
+     "name": "AARVIK TRANSPORT INC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-7804",
      "trucks": "1"
     }
    ],
@@ -359,7 +359,7 @@
    "top_cities": [
     [
      "Fresno",
-     38
+     36
     ],
     [
      "Sacramento",
@@ -371,22 +371,32 @@
     ],
     [
      "Fontana",
-     20
+     18
     ],
     [
      "Manteca",
-     19
+     18
     ]
    ],
    "yesterday": 9
   },
   "CO": {
    "lapses30d": 30,
-   "last30": 73,
-   "last7": 12,
+   "last30": 69,
+   "last7": 11,
    "name": "Colorado",
-   "renewals60d": 101,
+   "renewals60d": 100,
    "sample": [
+    {
+     "cargo": "General Freight",
+     "city": "Westminster",
+     "email": "g\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 6, 2026",
+     "insurer": "ARTISAN & TRUCKERS CASUALTY COMPANY",
+     "name": "Giannis Transportation LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-9580",
+     "trucks": "1"
+    },
     {
      "cargo": "General Freight; Other",
      "city": "Greeley",
@@ -396,16 +406,6 @@
      "name": "ISSA'S TRUCKING LLC",
      "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-7803",
      "trucks": "1"
-    },
-    {
-     "cargo": "General Freight; Fresh Produce; Grain/Feed; Farm Supplies",
-     "city": "Fort Lupton",
-     "email": "b\u2022\u2022\u2022@gmail.com",
-     "granted": "Dec 3, 2026",
-     "insurer": "ARTISAN & TRUCKERS CASUALTY COMPANY",
-     "name": "BEAU'S TRUCKING LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-8352",
-     "trucks": "4"
     },
     {
      "cargo": "General Freight",
@@ -418,14 +418,14 @@
      "trucks": "1"
     },
     {
-     "cargo": "General Freight",
-     "city": "Aurora",
-     "email": "y\u2022\u2022\u2022@gmail.com",
+     "cargo": "General Freight; Fresh Produce; Grain/Feed; Farm Supplies",
+     "city": "Fort Lupton",
+     "email": "b\u2022\u2022\u2022@gmail.com",
      "granted": "Dec 3, 2026",
      "insurer": "ARTISAN & TRUCKERS CASUALTY COMPANY",
-     "name": "Yahweh Transportation LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-2409",
-     "trucks": "1"
+     "name": "BEAU'S TRUCKING LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-8352",
+     "trucks": "4"
     },
     {
      "cargo": "General Freight; Metal Sheets/Coils; Logs/Poles/Beams; Building Materials; Fresh Produce; Meat; Dry Bulk; Refrigerated Food; Construction; Other",
@@ -450,7 +450,7 @@
     ],
     [
      "Colorado Springs",
-     7
+     4
     ],
     [
      "Brighton",
@@ -464,11 +464,11 @@
    "yesterday": 1
   },
   "CT": {
-   "lapses30d": 13,
-   "last30": 61,
+   "lapses30d": 16,
+   "last30": 60,
    "last7": 12,
    "name": "Connecticut",
-   "renewals60d": 65,
+   "renewals60d": 63,
    "sample": [
     {
      "cargo": "General Freight",
@@ -485,7 +485,7 @@
      "city": "New Haven",
      "email": "j\u2022\u2022\u2022@mcvacenv.com",
      "granted": "Dec 4, 2026",
-     "insurer": "NATIONAL UNION FIRE INSURANCE COMPANY OF PITTSBURGH, PA.",
+     "insurer": "",
      "name": "MCVAC ENVIRONMENTAL SERVICES INC",
      "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-1427",
      "trucks": "150"
@@ -544,15 +544,25 @@
      4
     ]
    ],
-   "yesterday": 1
+   "yesterday": 0
   },
   "DE": {
-   "lapses30d": 4,
-   "last30": 21,
-   "last7": 6,
+   "lapses30d": 5,
+   "last30": 22,
+   "last7": 7,
    "name": "Delaware",
    "renewals60d": 25,
    "sample": [
+    {
+     "cargo": "General Freight; Grain/Feed; Coal/Coke; Other",
+     "city": "Felton",
+     "email": "d\u2022\u2022\u2022@yahoo.com",
+     "granted": "Dec 6, 2026",
+     "insurer": "GEiCO Marine Insurance Company",
+     "name": "JUDY'S TRANSPORT LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-6099",
+     "trucks": "1"
+    },
     {
      "cargo": "General Freight",
      "city": "Frankford",
@@ -592,16 +602,6 @@
      "name": "Jovanny Freight Solutions LLC",
      "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-1826",
      "trucks": "1"
-    },
-    {
-     "cargo": "General Freight",
-     "city": "New Castle",
-     "email": "l\u2022\u2022\u2022@gmail.com",
-     "granted": "Dec 1, 2026",
-     "insurer": "GEiCO Marine Insurance Company",
-     "name": "NextGen Hauling & Logistics LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-1930",
-     "trucks": "1"
     }
    ],
    "slug": "delaware",
@@ -630,60 +630,60 @@
    "yesterday": 1
   },
   "FL": {
-   "lapses30d": 179,
-   "last30": 367,
-   "last7": 91,
+   "lapses30d": 146,
+   "last30": 365,
+   "last7": 90,
    "name": "Florida",
-   "renewals60d": 560,
+   "renewals60d": 571,
    "sample": [
     {
-     "cargo": "General Freight",
-     "city": "Holiday",
-     "email": "H\u2022\u2022\u2022@GMAIL.COM",
-     "granted": "Dec 5, 2026",
+     "cargo": "General Freight; Fresh Produce",
+     "city": "Ocoee",
+     "email": "s\u2022\u2022\u2022@outlook.com",
+     "granted": "Dec 6, 2026",
      "insurer": "PROGRESSIVE EXPRESS INSURANCE COMPANY",
-     "name": "Big H Transportation, Commercial Fishing and Catering, LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-1612",
+     "name": "SMEJA Logistics LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-5738",
      "trucks": "1"
     },
     {
      "cargo": "General Freight",
-     "city": "Hialeah",
-     "email": "h\u2022\u2022\u2022@gmail.com",
-     "granted": "Dec 5, 2026",
-     "insurer": "PROGRESSIVE EXPRESS INSURANCE COMPANY",
-     "name": "Haulin & Ballin LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-1423",
-     "trucks": "2"
-    },
-    {
-     "cargo": "General Freight",
-     "city": "Homestead",
-     "email": "T\u2022\u2022\u2022@GMAIL.COM",
-     "granted": "Dec 5, 2026",
-     "insurer": "PROGRESSIVE EXPRESS INSURANCE COMPANY",
-     "name": "VELTO TRANSPORT LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-6349",
-     "trucks": "1"
-    },
-    {
-     "cargo": "General Freight; Metal Sheets/Coils; Motor Vehicles; Logs/Poles/Beams; Building Materials; Fresh Produce; Meat; U.S. Mail; Dry Bulk; Refrigerated Food; Farm Supplies; Construction",
-     "city": "Port Saint Lucie",
-     "email": "h\u2022\u2022\u2022@quality-holdings.com",
-     "granted": "Dec 5, 2026",
-     "insurer": "PROGRESSIVE EXPRESS INSURANCE COMPANY",
-     "name": "QUALITY HOLDINGS AND REMODELING INC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-1049",
-     "trucks": "2"
-    },
-    {
-     "cargo": "General Freight",
-     "city": "Immokalee",
-     "email": "b\u2022\u2022\u2022@gmail.com",
-     "granted": "Dec 5, 2026",
+     "city": "Crawfordville",
+     "email": "i\u2022\u2022\u2022@avalkalcomp.com",
+     "granted": "Dec 6, 2026",
      "insurer": "GEiCO Marine Insurance Company",
-     "name": "B-LINE LOGISTICS SERVICES LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-5093",
+     "name": "VAL & KAL LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-3002",
+     "trucks": "1"
+    },
+    {
+     "cargo": "General Freight; Building Materials; Machinery (Large); Construction",
+     "city": "Citrus Springs",
+     "email": "d\u2022\u2022\u2022@outlook.com",
+     "granted": "Dec 6, 2026",
+     "insurer": "GEiCO Marine Insurance Company",
+     "name": "DIAMOND D LOGISTICS LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-1313",
+     "trucks": "1"
+    },
+    {
+     "cargo": "General Freight",
+     "city": "Cape Coral",
+     "email": "s\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 6, 2026",
+     "insurer": "GEiCO Marine Insurance Company",
+     "name": "SWIFTGO PRO LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-1959",
+     "trucks": "1"
+    },
+    {
+     "cargo": "General Freight",
+     "city": "Jacksonville",
+     "email": "e\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 6, 2026",
+     "insurer": "PROGRESSIVE EXPRESS INSURANCE COMPANY",
+     "name": "EVERYTHING  CRISS LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-9077",
      "trucks": "1"
     }
    ],
@@ -698,11 +698,11 @@
      32
     ],
     [
-     "Kissimmee",
+     "Jacksonville",
      18
     ],
     [
-     "Jacksonville",
+     "Kissimmee",
      17
     ],
     [
@@ -713,41 +713,21 @@
    "yesterday": 6
   },
   "GA": {
-   "lapses30d": 77,
-   "last30": 209,
-   "last7": 47,
+   "lapses30d": 83,
+   "last30": 205,
+   "last7": 45,
    "name": "Georgia",
-   "renewals60d": 243,
+   "renewals60d": 249,
    "sample": [
     {
      "cargo": "General Freight",
-     "city": "Midway",
-     "email": "a\u2022\u2022\u2022@dispatchaps.com",
-     "granted": "Dec 5, 2026",
+     "city": "Moultrie",
+     "email": "a\u2022\u2022\u2022@icloud.com",
+     "granted": "Dec 6, 2026",
      "insurer": "PROGRESSIVE MOUNTAIN INSURANCE COMPANY OF OHIO",
-     "name": "APS Logistics Carriers LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-9953",
+     "name": "Mean Delene Transport LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-7525",
      "trucks": "2"
-    },
-    {
-     "cargo": "General Freight",
-     "city": "Sugar Valley",
-     "email": "G\u2022\u2022\u2022@YAHOO.COM",
-     "granted": "Dec 5, 2026",
-     "insurer": "PROGRESSIVE MOUNTAIN INSURANCE COMPANY OF OHIO",
-     "name": "GLC TRUCKING LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-9124",
-     "trucks": "1"
-    },
-    {
-     "cargo": "General Freight",
-     "city": "Decatur",
-     "email": "F\u2022\u2022\u2022@GMAIL.COM",
-     "granted": "Dec 5, 2026",
-     "insurer": "Highlander Specialty Insurance Company",
-     "name": "Freightway Xpedite LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-8586",
-     "trucks": "4"
     },
     {
      "cargo": "General Freight; Intermodal Containers",
@@ -761,13 +741,33 @@
     },
     {
      "cargo": "General Freight",
-     "city": "Stone Mountain",
-     "email": "g\u2022\u2022\u2022@gmail.com",
+     "city": "Sugar Valley",
+     "email": "G\u2022\u2022\u2022@YAHOO.COM",
      "granted": "Dec 5, 2026",
      "insurer": "PROGRESSIVE MOUNTAIN INSURANCE COMPANY OF OHIO",
-     "name": "Governor Trucking LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-8172",
+     "name": "GLC TRUCKING LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-9124",
      "trucks": "1"
+    },
+    {
+     "cargo": "General Freight",
+     "city": "Douglasville",
+     "email": "k\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 5, 2026",
+     "insurer": "PROGRESSIVE MOUNTAIN INSURANCE COMPANY OF OHIO",
+     "name": "KERANDGEBUSINESS LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-9403",
+     "trucks": "1"
+    },
+    {
+     "cargo": "General Freight",
+     "city": "Decatur",
+     "email": "F\u2022\u2022\u2022@GMAIL.COM",
+     "granted": "Dec 5, 2026",
+     "insurer": "Highlander Specialty Insurance Company",
+     "name": "Freightway Xpedite LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-8586",
+     "trucks": "4"
     }
    ],
    "slug": "georgia",
@@ -778,22 +778,22 @@
     ],
     [
      "Lawrenceville",
-     9
+     8
     ],
     [
      "Savannah",
      6
     ],
     [
-     "Decatur",
+     "Douglasville",
      5
     ],
     [
-     "Duluth",
+     "Decatur",
      5
     ]
    ],
-   "yesterday": 5
+   "yesterday": 1
   },
   "HI": {
    "lapses30d": 0,
@@ -823,11 +823,11 @@
    "yesterday": 0
   },
   "IA": {
-   "lapses30d": 15,
-   "last30": 52,
-   "last7": 12,
+   "lapses30d": 13,
+   "last30": 49,
+   "last7": 13,
    "name": "Iowa",
-   "renewals60d": 73,
+   "renewals60d": 72,
    "sample": [
     {
      "cargo": "Building Materials; Construction",
@@ -841,12 +841,12 @@
     },
     {
      "cargo": "General Freight",
-     "city": "Iowa Falls",
-     "email": "c\u2022\u2022\u2022@gmail.com",
-     "granted": "Dec 4, 2026",
+     "city": "Waterloo",
+     "email": "t\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 5, 2026",
      "insurer": "PROGRESSIVE NORTHERN INSURANCE COMPANY",
-     "name": "CrossState Logistics Inc",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-0132",
+     "name": "TJ Kash Logistics LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-1957",
      "trucks": "1"
     },
     {
@@ -861,22 +861,22 @@
     },
     {
      "cargo": "General Freight",
+     "city": "Iowa Falls",
+     "email": "c\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 4, 2026",
+     "insurer": "PROGRESSIVE NORTHERN INSURANCE COMPANY",
+     "name": "CrossState Logistics Inc",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-0132",
+     "trucks": "1"
+    },
+    {
+     "cargo": "General Freight",
      "city": "Waterloo",
      "email": "D\u2022\u2022\u2022@GMAIL.COM",
      "granted": "Dec 3, 2026",
      "insurer": "PROGRESSIVE NORTHERN INSURANCE COMPANY",
      "name": "GX INTER SERVISE, LLC",
      "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-6894",
-     "trucks": "1"
-    },
-    {
-     "cargo": "General Freight",
-     "city": "North Liberty",
-     "email": "m\u2022\u2022\u2022@gmail.com",
-     "granted": "Dec 2, 2026",
-     "insurer": "GEiCO Marine Insurance Company",
-     "name": "MGM & SONS ENTERPRISES LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-7404",
      "trucks": "1"
     }
    ],
@@ -891,36 +891,56 @@
      5
     ],
     [
+     "Waterloo",
+     3
+    ],
+    [
      "Urbandale",
      3
     ],
     [
-     "North Liberty",
-     3
-    ],
-    [
-     "Iowa Falls",
+     "Davenport",
      2
     ]
    ],
-   "yesterday": 1
+   "yesterday": 0
   },
   "ID": {
-   "lapses30d": 8,
-   "last30": 26,
-   "last7": 10,
+   "lapses30d": 6,
+   "last30": 25,
+   "last7": 12,
    "name": "Idaho",
-   "renewals60d": 38,
+   "renewals60d": 39,
    "sample": [
     {
-     "cargo": "General Freight; Logs/Poles/Beams; Building Materials; Construction",
-     "city": "Gooding",
-     "email": "c\u2022\u2022\u2022@gmail.com",
-     "granted": "Dec 3, 2026",
-     "insurer": "Great West Casualty Co",
-     "name": "C REED TRANSPORT LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-3529",
+     "cargo": "General Freight; Building Materials; Construction",
+     "city": "Caldwell",
+     "email": "d\u2022\u2022\u2022@jemzlogisticsllc.com",
+     "granted": "Dec 6, 2026",
+     "insurer": "UNITED FINANCIAL CASUALTY COMPANY",
+     "name": "Jemz Logistics LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-2808",
+     "trucks": "2"
+    },
+    {
+     "cargo": "General Freight",
+     "city": "White Bird",
+     "email": "n\u2022\u2022\u2022@yahoo.com",
+     "granted": "Dec 6, 2026",
+     "insurer": "UNITED FINANCIAL CASUALTY COMPANY",
+     "name": "Amy Dog Trucking LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-7512",
      "trucks": "1"
+    },
+    {
+     "cargo": "General Freight; Household Goods; Livestock",
+     "city": "Rexburg",
+     "email": "u\u2022\u2022\u2022@archertransport.net",
+     "granted": "Dec 6, 2026",
+     "insurer": "UNITED FINANCIAL CASUALTY COMPANY",
+     "name": "Uriah Lee Barker",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-2901",
+     "trucks": "2"
     },
     {
      "cargo": "",
@@ -933,33 +953,13 @@
      "trucks": "1"
     },
     {
-     "cargo": "Liquids/Gases; Grain/Feed; Other",
-     "city": "Caldwell",
-     "email": "p\u2022\u2022\u2022@p-ldairy.com",
-     "granted": "Dec 2, 2026",
+     "cargo": "General Freight; Logs/Poles/Beams; Building Materials; Construction",
+     "city": "Gooding",
+     "email": "c\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 3, 2026",
      "insurer": "Great West Casualty Co",
-     "name": "DIAMOND D AG TRANSPORT",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-7535",
-     "trucks": "6"
-    },
-    {
-     "cargo": "General Freight; Motor Vehicles; Logs/Poles/Beams; Building Materials; Machinery (Large); Farm Supplies; Construction",
-     "city": "Jerome",
-     "email": "i\u2022\u2022\u2022@exexinc.com",
-     "granted": "Dec 2, 2026",
-     "insurer": "Arch Insurance Company",
-     "name": "EXTREME EXCAVATION INC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-7625",
-     "trucks": "2"
-    },
-    {
-     "cargo": "General Freight; Other",
-     "city": "Bloomington",
-     "email": "j\u2022\u2022\u2022@cwagons.com",
-     "granted": "Dec 2, 2026",
-     "insurer": "UNITED FINANCIAL CASUALTY COMPANY",
-     "name": "CONESTOGA WAGON COMPANY LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-0525",
+     "name": "C REED TRANSPORT LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-3529",
      "trucks": "1"
     }
    ],
@@ -970,11 +970,11 @@
      5
     ],
     [
-     "Rathdrum",
+     "Caldwell",
      2
     ],
     [
-     "Jerome",
+     "Rathdrum",
      2
     ],
     [
@@ -986,63 +986,63 @@
      2
     ]
    ],
-   "yesterday": 0
+   "yesterday": 3
   },
   "IL": {
-   "lapses30d": 75,
-   "last30": 350,
-   "last7": 84,
+   "lapses30d": 137,
+   "last30": 336,
+   "last7": 82,
    "name": "Illinois",
-   "renewals60d": 575,
+   "renewals60d": 579,
    "sample": [
     {
      "cargo": "General Freight",
-     "city": "Aurora",
-     "email": "A\u2022\u2022\u2022@GMAIL.COM",
-     "granted": "Dec 5, 2026",
+     "city": "Wheeling",
+     "email": "a\u2022\u2022\u2022@yahoo.com",
+     "granted": "Dec 6, 2026",
      "insurer": "ARTISAN & TRUCKERS CASUALTY COMPANY",
-     "name": "ALI IMRAN GLOBAL INC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-0990",
-     "trucks": "2"
-    },
-    {
-     "cargo": "",
-     "city": "Rochelle",
-     "email": "A\u2022\u2022\u2022@GMAIL.COM",
-     "granted": "Dec 5, 2026",
-     "insurer": "ARTISAN & TRUCKERS CASUALTY COMPANY",
-     "name": "Advanced Road Trips, LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-2992",
+     "name": "VIA NOVA EXPRESS LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-9565",
      "trucks": "1"
     },
     {
-     "cargo": "General Freight",
-     "city": "Chicago",
-     "email": "m\u2022\u2022\u2022@gmail.com",
-     "granted": "Dec 5, 2026",
-     "insurer": "PROGRESSIVE COUNTY MUTUAL",
-     "name": "MARS24LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-8893",
-     "trucks": "3"
-    },
-    {
-     "cargo": "General Freight; Intermodal Containers",
-     "city": "Cicero",
-     "email": "A\u2022\u2022\u2022@GMAIL.COM",
-     "granted": "Dec 5, 2026",
+     "cargo": "General Freight; Metal Sheets/Coils; Logs/Poles/Beams; Machinery (Large); Beverages; Paper Products",
+     "city": "Willowbrook",
+     "email": "m\u2022\u2022\u2022@infernofreight.net",
+     "granted": "Dec 6, 2026",
      "insurer": "ARTISAN & TRUCKERS CASUALTY COMPANY",
-     "name": "A2M EXPRESS INC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-0707",
-     "trucks": "2"
+     "name": "INFERNO FREIGHT INC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-8758",
+     "trucks": "4"
     },
     {
      "cargo": "General Freight",
-     "city": "Schaumburg",
-     "email": "T\u2022\u2022\u2022@GMAIL.COM",
-     "granted": "Dec 5, 2026",
+     "city": "Oak Park",
+     "email": "s\u2022\u2022\u2022@afjlogistics.com",
+     "granted": "Dec 6, 2026",
      "insurer": "ARTISAN & TRUCKERS CASUALTY COMPANY",
-     "name": "TLS SEVEN LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-0212",
+     "name": "AFJ LOGISTICS LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-8478",
+     "trucks": "1"
+    },
+    {
+     "cargo": "",
+     "city": "Gurnee",
+     "email": "a\u2022\u2022\u2022@yahoo.com",
+     "granted": "Dec 6, 2026",
+     "insurer": "ARTISAN & TRUCKERS CASUALTY COMPANY",
+     "name": "FLETE FLEET Transportation Services LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-7407",
+     "trucks": "1"
+    },
+    {
+     "cargo": "General Freight; Other",
+     "city": "Des Plaines",
+     "email": "d\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 6, 2026",
+     "insurer": "GEiCO Marine Insurance Company",
+     "name": "DEER PROTRANS LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-0071",
      "trucks": "1"
     }
    ],
@@ -1050,7 +1050,7 @@
    "top_cities": [
     [
      "Chicago",
-     50
+     46
     ],
     [
      "Des Plaines",
@@ -1066,27 +1066,27 @@
     ],
     [
      "Naperville",
-     10
+     8
     ]
    ],
-   "yesterday": 10
+   "yesterday": 6
   },
   "IN": {
-   "lapses30d": 43,
-   "last30": 138,
-   "last7": 40,
+   "lapses30d": 67,
+   "last30": 133,
+   "last7": 38,
    "name": "Indiana",
    "renewals60d": 218,
    "sample": [
     {
-     "cargo": "Drive/Tow Vehicles",
-     "city": "Chandler",
-     "email": "J\u2022\u2022\u2022@GMAIL.COM",
+     "cargo": "General Freight",
+     "city": "Indianapolis",
+     "email": "i\u2022\u2022\u2022@gmail.com",
      "granted": "Dec 5, 2026",
      "insurer": "PROGRESSIVE SOUTHEASTERN INSURANCE COMPANY",
-     "name": "Clay's Towing LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-6893",
-     "trucks": "2"
+     "name": "IndyNa logistic llc",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-4948",
+     "trucks": "1"
     },
     {
      "cargo": "General Freight; Fresh Produce; Grain/Feed; Meat; Refrigerated Food; Other",
@@ -1096,6 +1096,16 @@
      "insurer": "Universal Casualty Risk Retention Group, Inc",
      "name": "RYDER TRANSPORT INC",
      "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-8634",
+     "trucks": "1"
+    },
+    {
+     "cargo": "General Freight",
+     "city": "Indianapolis",
+     "email": "f\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 5, 2026",
+     "insurer": "GEiCO Marine Insurance Company",
+     "name": "FRIDAY EXPRESS INC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-1301",
      "trucks": "1"
     },
     {
@@ -1109,23 +1119,13 @@
      "trucks": "13"
     },
     {
-     "cargo": "General Freight",
-     "city": "Indianapolis",
-     "email": "f\u2022\u2022\u2022@gmail.com",
+     "cargo": "Drive/Tow Vehicles",
+     "city": "Chandler",
+     "email": "J\u2022\u2022\u2022@GMAIL.COM",
      "granted": "Dec 5, 2026",
-     "insurer": "GEiCO Marine Insurance Company",
-     "name": "FRIDAY EXPRESS INC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-1301",
-     "trucks": "1"
-    },
-    {
-     "cargo": "",
-     "city": "Greenfield",
-     "email": "s\u2022\u2022\u2022@sagesubsurfacesolutions.com",
-     "granted": "Dec 4, 2026",
-     "insurer": "EMCASCO Insurance Company",
-     "name": "Sage Drilling LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-8282",
+     "insurer": "PROGRESSIVE SOUTHEASTERN INSURANCE COMPANY",
+     "name": "Clay's Towing LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-6893",
      "trucks": "2"
     }
    ],
@@ -1133,7 +1133,7 @@
    "top_cities": [
     [
      "Indianapolis",
-     49
+     48
     ],
     [
      "Greenwood",
@@ -1148,18 +1148,18 @@
      5
     ],
     [
-     "Avon",
+     "Valparaiso",
      4
     ]
    ],
-   "yesterday": 4
+   "yesterday": 0
   },
   "KS": {
-   "lapses30d": 13,
-   "last30": 34,
+   "lapses30d": 12,
+   "last30": 32,
    "last7": 7,
    "name": "Kansas",
-   "renewals60d": 93,
+   "renewals60d": 91,
    "sample": [
     {
      "cargo": "General Freight",
@@ -1169,6 +1169,16 @@
      "insurer": "UNITED FINANCIAL CASUALTY COMPANY",
      "name": "ZX EXPRESS INC",
      "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-0043",
+     "trucks": "2"
+    },
+    {
+     "cargo": "General Freight",
+     "city": "Kansas City",
+     "email": "w\u2022\u2022\u2022@icloud.com",
+     "granted": "Dec 3, 2026",
+     "insurer": "GEiCO Marine Insurance Company",
+     "name": "OTIS EUGENE WARREN",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-0427",
      "trucks": "2"
     },
     {
@@ -1182,16 +1192,6 @@
      "trucks": "8"
     },
     {
-     "cargo": "General Freight",
-     "city": "Kansas City",
-     "email": "w\u2022\u2022\u2022@icloud.com",
-     "granted": "Dec 3, 2026",
-     "insurer": "GEiCO Marine Insurance Company",
-     "name": "OTIS EUGENE WARREN",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-0427",
-     "trucks": "2"
-    },
-    {
      "cargo": "General Freight; Dry Bulk; Other",
      "city": "Westmoreland",
      "email": "r\u2022\u2022\u2022@yahoo.com",
@@ -1203,12 +1203,12 @@
     },
     {
      "cargo": "General Freight",
-     "city": "Goodland",
-     "email": "r\u2022\u2022\u2022@gmail.com",
+     "city": "Kansas City",
+     "email": "p\u2022\u2022\u2022@gmail.com",
      "granted": "Dec 1, 2026",
      "insurer": "UNITED FINANCIAL CASUALTY COMPANY",
-     "name": "Mr. Farvee investments llc",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-4701",
+     "name": "Perez Chavez transportation LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-2195",
      "trucks": "1"
     }
    ],
@@ -1224,26 +1224,46 @@
     ],
     [
      "Wichita",
-     4
-    ],
-    [
-     "Shawnee",
      3
     ],
     [
      "Salina",
+     2
+    ],
+    [
+     "Olathe",
      2
     ]
    ],
    "yesterday": 0
   },
   "KY": {
-   "lapses30d": 21,
-   "last30": 64,
-   "last7": 16,
+   "lapses30d": 14,
+   "last30": 63,
+   "last7": 18,
    "name": "Kentucky",
    "renewals60d": 90,
    "sample": [
+    {
+     "cargo": "General Freight",
+     "city": "Louisville",
+     "email": "w\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 6, 2026",
+     "insurer": "Canal Insurance Company",
+     "name": "WINWAY EXPRESS LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-7833",
+     "trucks": "1"
+    },
+    {
+     "cargo": "General Freight",
+     "city": "Louisville",
+     "email": "e\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 6, 2026",
+     "insurer": "UNITED FINANCIAL CASUALTY COMPANY",
+     "name": "Emaan Express LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-6379",
+     "trucks": "1"
+    },
     {
      "cargo": "General Freight",
      "city": "Louisville",
@@ -1266,40 +1286,20 @@
     },
     {
      "cargo": "General Freight",
-     "city": "Bowling Green",
-     "email": "i\u2022\u2022\u2022@gmail.com",
-     "granted": "Dec 4, 2026",
-     "insurer": "UNITED FINANCIAL CASUALTY COMPANY",
-     "name": "IRO DE LUS TRANSPORT LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-9338",
-     "trucks": "1"
-    },
-    {
-     "cargo": "General Freight",
      "city": "Louisville",
-     "email": "f\u2022\u2022\u2022@gmail.com",
-     "granted": "Dec 4, 2026",
+     "email": "N\u2022\u2022\u2022@GMAIL.COM",
+     "granted": "Dec 5, 2026",
      "insurer": "UNITED FINANCIAL CASUALTY COMPANY",
-     "name": "Freight Mill Llc",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-0433",
-     "trucks": "1"
-    },
-    {
-     "cargo": "General Freight; Motor Vehicles; Drive/Tow Vehicles",
-     "city": "Henderson",
-     "email": "w\u2022\u2022\u2022@gmail.com",
-     "granted": "Dec 3, 2026",
-     "insurer": "Central Mutual Insurance Company",
-     "name": "WILLETT TOWING LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-4370",
-     "trucks": "4"
+     "name": "MAYITO TRANSPORTATION LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-1172",
+     "trucks": "2"
     }
    ],
    "slug": "kentucky",
    "top_cities": [
     [
      "Louisville",
-     21
+     23
     ],
     [
      "Lexington",
@@ -1321,12 +1321,22 @@
    "yesterday": 2
   },
   "LA": {
-   "lapses30d": 9,
+   "lapses30d": 12,
    "last30": 22,
-   "last7": 2,
+   "last7": 3,
    "name": "Louisiana",
    "renewals60d": 35,
    "sample": [
+    {
+     "cargo": "General Freight; Motor Vehicles",
+     "city": "Albany",
+     "email": "l\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 6, 2026",
+     "insurer": "Fortegra Specialty Insurance Company",
+     "name": "TOUCHES OF CLASS TOWING & RECOVERY LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-1030",
+     "trucks": "3"
+    },
     {
      "cargo": "General Freight",
      "city": "Kenner",
@@ -1366,27 +1376,21 @@
      "name": "Autobee1 Transport Inc",
      "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-5765",
      "trucks": "4"
-    },
-    {
-     "cargo": "General Freight",
-     "city": "Mansfield",
-     "email": "d\u2022\u2022\u2022@gmail.com",
-     "granted": "Nov 25, 2026",
-     "insurer": "PROGRESSIVE PALOVERDE INSURANCE COMPANY",
-     "name": "Dedicated Delivery Corp",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-3666",
-     "trucks": "1"
     }
    ],
    "slug": "louisiana",
    "top_cities": [
     [
-     "New Orleans",
-     3
-    ],
-    [
      "Shreveport",
      2
+    ],
+    [
+     "New Orleans",
+     2
+    ],
+    [
+     "Albany",
+     1
     ],
     [
      "Kenner",
@@ -1395,21 +1399,27 @@
     [
      "Leesville",
      1
-    ],
-    [
-     "Zachary",
-     1
     ]
    ],
-   "yesterday": 0
+   "yesterday": 1
   },
   "MA": {
-   "lapses30d": 22,
-   "last30": 56,
-   "last7": 14,
+   "lapses30d": 20,
+   "last30": 57,
+   "last7": 15,
    "name": "Massachusetts",
-   "renewals60d": 57,
+   "renewals60d": 58,
    "sample": [
+    {
+     "cargo": "General Freight",
+     "city": "North Andover",
+     "email": "n\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 6, 2026",
+     "insurer": "Progressive Casualty Insurance Company",
+     "name": "NEAN Logistics LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-0843",
+     "trucks": "2"
+    },
     {
      "cargo": "General Freight; Farm Supplies; Other",
      "city": "Chicopee",
@@ -1418,16 +1428,6 @@
      "insurer": "Pilgrim Insurance Company",
      "name": "AA TRANSPORT LLC",
      "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-0095",
-     "trucks": "2"
-    },
-    {
-     "cargo": "Building Materials; Construction; Other",
-     "city": "Fitchburg",
-     "email": "g\u2022\u2022\u2022@hotmail.com",
-     "granted": "Dec 3, 2026",
-     "insurer": "The Commerce Insurance Company",
-     "name": "ILG TRUCKING CORP",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-0297",
      "trucks": "2"
     },
     {
@@ -1451,14 +1451,14 @@
      "trucks": "1"
     },
     {
-     "cargo": "General Freight; Meat; Refrigerated Food",
-     "city": "Middleton",
-     "email": "c\u2022\u2022\u2022@woodlandsouthcapital.com",
-     "granted": "Dec 2, 2026",
-     "insurer": "PROGRESSIVE PREFERRED INSURANCE CO.",
-     "name": "WSC LOGI INC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-0978",
-     "trucks": "7"
+     "cargo": "Building Materials; Construction; Other",
+     "city": "Fitchburg",
+     "email": "g\u2022\u2022\u2022@hotmail.com",
+     "granted": "Dec 3, 2026",
+     "insurer": "The Commerce Insurance Company",
+     "name": "ILG TRUCKING CORP",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-0297",
+     "trucks": "2"
     }
    ],
    "slug": "massachusetts",
@@ -1480,19 +1480,29 @@
      3
     ],
     [
-     "Fitchburg",
+     "New Bedford",
      2
     ]
    ],
-   "yesterday": 0
+   "yesterday": 1
   },
   "MD": {
-   "lapses30d": 36,
-   "last30": 98,
+   "lapses30d": 30,
+   "last30": 96,
    "last7": 35,
    "name": "Maryland",
-   "renewals60d": 91,
+   "renewals60d": 93,
    "sample": [
+    {
+     "cargo": "General Freight; Household Goods; Metal Sheets/Coils; Logs/Poles/Beams; Building Materials; Machinery (Large); Grain/Feed; U.S. Mail; Dry Bulk; Beverages; Paper Products; Construction",
+     "city": "Cockeysville",
+     "email": "l\u2022\u2022\u2022@touchstonecdl.com",
+     "granted": "Dec 5, 2026",
+     "insurer": "Progressive Casualty Insurance Company",
+     "name": "TOUCHSTONE LOGISTICS LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-8237",
+     "trucks": "2"
+    },
     {
      "cargo": "General Freight",
      "city": "Owings Mills",
@@ -1504,13 +1514,13 @@
      "trucks": "1"
     },
     {
-     "cargo": "General Freight; Household Goods; Metal Sheets/Coils; Logs/Poles/Beams; Building Materials; Machinery (Large); Grain/Feed; U.S. Mail; Dry Bulk; Beverages; Paper Products; Construction",
-     "city": "Cockeysville",
-     "email": "l\u2022\u2022\u2022@touchstonecdl.com",
-     "granted": "Dec 5, 2026",
+     "cargo": "General Freight",
+     "city": "Bel Air",
+     "email": "g\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 4, 2026",
      "insurer": "Progressive Casualty Insurance Company",
-     "name": "TOUCHSTONE LOGISTICS LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-8237",
+     "name": "VILLANI'S LEGACY LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-4902",
      "trucks": "2"
     },
     {
@@ -1525,30 +1535,20 @@
     },
     {
      "cargo": "General Freight; Other",
-     "city": "Hyattsville",
-     "email": "n\u2022\u2022\u2022@gmail.com",
-     "granted": "Dec 4, 2026",
-     "insurer": "Agency Insurance Company of Maryland, Inc",
-     "name": "NORTH STAR NTC LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-8628",
-     "trucks": "1"
-    },
-    {
-     "cargo": "General Freight",
-     "city": "Bel Air",
-     "email": "g\u2022\u2022\u2022@gmail.com",
+     "city": "Williamsport",
+     "email": "J\u2022\u2022\u2022@GMAIL.COM",
      "granted": "Dec 4, 2026",
      "insurer": "Progressive Casualty Insurance Company",
-     "name": "VILLANI'S LEGACY LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-4902",
-     "trucks": "2"
+     "name": "JER TRUCKING LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-1761",
+     "trucks": "1"
     }
    ],
    "slug": "maryland",
    "top_cities": [
     [
      "Baltimore",
-     10
+     9
     ],
     [
      "Germantown",
@@ -1567,11 +1567,11 @@
      3
     ]
    ],
-   "yesterday": 2
+   "yesterday": 0
   },
   "ME": {
    "lapses30d": 3,
-   "last30": 9,
+   "last30": 8,
    "last7": 0,
    "name": "Maine",
    "renewals60d": 9,
@@ -1611,7 +1611,7 @@
      "city": "Lisbon",
      "email": "f\u2022\u2022\u2022@outlook.com",
      "granted": "Nov 13, 2026",
-     "insurer": "CorePointe Insurance Company",
+     "insurer": "",
      "name": "Fraser & Sons LLC",
      "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-1299",
      "trucks": "2"
@@ -1653,21 +1653,21 @@
    "yesterday": 0
   },
   "MI": {
-   "lapses30d": 35,
-   "last30": 122,
+   "lapses30d": 40,
+   "last30": 116,
    "last7": 24,
    "name": "Michigan",
-   "renewals60d": 159,
+   "renewals60d": 161,
    "sample": [
     {
-     "cargo": "General Freight; Motor Vehicles; Drive/Tow Vehicles; Intermodal Containers",
-     "city": "Hillsdale",
-     "email": "n\u2022\u2022\u2022@gmail.com",
-     "granted": "Dec 5, 2026",
+     "cargo": "General Freight",
+     "city": "Coldwater",
+     "email": "e\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 6, 2026",
      "insurer": "PROGRESSIVE MICHIGAN INSURANCE COMPANY",
-     "name": "NEW HILLS BRO LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-1447",
-     "trucks": "2"
+     "name": "Eysmamzah trucking llc",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-1336",
+     "trucks": "1"
     },
     {
      "cargo": "Building Materials; Grain/Feed; Farm Supplies; Construction",
@@ -1700,14 +1700,14 @@
      "trucks": "2"
     },
     {
-     "cargo": "General Freight",
-     "city": "Luna Pier",
-     "email": "f\u2022\u2022\u2022@gmail.com",
-     "granted": "Dec 4, 2026",
+     "cargo": "General Freight; Motor Vehicles; Drive/Tow Vehicles; Intermodal Containers",
+     "city": "Hillsdale",
+     "email": "n\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 5, 2026",
      "insurer": "PROGRESSIVE MICHIGAN INSURANCE COMPANY",
-     "name": "Flex Express LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-0124",
-     "trucks": "1"
+     "name": "NEW HILLS BRO LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-1447",
+     "trucks": "2"
     }
    ],
    "slug": "michigan",
@@ -1725,33 +1725,23 @@
      7
     ],
     [
-     "Grand Rapids",
+     "Coldwater",
      5
     ],
     [
-     "Sterling Heights",
+     "Grand Rapids",
      5
     ]
    ],
-   "yesterday": 4
+   "yesterday": 1
   },
   "MN": {
-   "lapses30d": 29,
-   "last30": 116,
-   "last7": 32,
+   "lapses30d": 22,
+   "last30": 110,
+   "last7": 30,
    "name": "Minnesota",
-   "renewals60d": 156,
+   "renewals60d": 155,
    "sample": [
-    {
-     "cargo": "General Freight",
-     "city": "Shakopee",
-     "email": "j\u2022\u2022\u2022@gmail.com",
-     "granted": "Dec 5, 2026",
-     "insurer": "UNITED FINANCIAL CASUALTY COMPANY",
-     "name": "Janna Logistics LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-6413",
-     "trucks": "1"
-    },
     {
      "cargo": "General Freight; Building Materials; Machinery (Large); U.S. Mail; Paper Products; Construction",
      "city": "Apple Valley",
@@ -1764,12 +1754,12 @@
     },
     {
      "cargo": "General Freight",
-     "city": "Owatonna",
-     "email": "J\u2022\u2022\u2022@GMAIL.COM",
-     "granted": "Dec 4, 2026",
+     "city": "Shakopee",
+     "email": "j\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 5, 2026",
      "insurer": "UNITED FINANCIAL CASUALTY COMPANY",
-     "name": "Johnson Logis LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-7545",
+     "name": "Janna Logistics LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-6413",
      "trucks": "1"
     },
     {
@@ -1784,12 +1774,22 @@
     },
     {
      "cargo": "General Freight",
-     "city": "Lakeville",
-     "email": "h\u2022\u2022\u2022@gmail.com",
+     "city": "Owatonna",
+     "email": "J\u2022\u2022\u2022@GMAIL.COM",
      "granted": "Dec 4, 2026",
      "insurer": "UNITED FINANCIAL CASUALTY COMPANY",
-     "name": "EBK Transportation LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-8383",
+     "name": "Johnson Logis LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-7545",
+     "trucks": "1"
+    },
+    {
+     "cargo": "General Freight",
+     "city": "New Brighton",
+     "email": "i\u2022\u2022\u2022@crosscountryxpressllc.com",
+     "granted": "Dec 4, 2026",
+     "insurer": "UNITED FINANCIAL CASUALTY COMPANY",
+     "name": "CROSS COUNTRY XPRESS L. L. C.",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-9074",
      "trucks": "1"
     }
    ],
@@ -1797,11 +1797,11 @@
    "top_cities": [
     [
      "Minneapolis",
-     22
+     20
     ],
     [
      "Saint Cloud",
-     15
+     14
     ],
     [
      "Saint Paul",
@@ -1816,15 +1816,25 @@
      3
     ]
    ],
-   "yesterday": 2
+   "yesterday": 0
   },
   "MO": {
-   "lapses30d": 22,
-   "last30": 77,
+   "lapses30d": 20,
+   "last30": 75,
    "last7": 19,
    "name": "Missouri",
-   "renewals60d": 127,
+   "renewals60d": 124,
    "sample": [
+    {
+     "cargo": "General Freight",
+     "city": "Festus",
+     "email": "h\u2022\u2022\u2022@yahoo.com",
+     "granted": "Dec 6, 2026",
+     "insurer": "Progressive Casualty Insurance Company",
+     "name": "STEPHEN WAYNE HOLLEY SR",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-2172",
+     "trucks": "1"
+    },
     {
      "cargo": "General Freight",
      "city": "Independence",
@@ -1836,23 +1846,23 @@
      "trucks": "1"
     },
     {
-     "cargo": "General Freight",
+     "cargo": "General Freight; Intermodal Containers",
      "city": "Kansas City",
-     "email": "i\u2022\u2022\u2022@m3cargoinc.com",
+     "email": "y\u2022\u2022\u2022@gmail.com",
      "granted": "Dec 4, 2026",
      "insurer": "Progressive Casualty Insurance Company",
-     "name": "M3 CARGO INC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-2427",
-     "trucks": "1"
+     "name": "ETHIO TRUCK LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-8269",
+     "trucks": "3"
     },
     {
-     "cargo": "General Freight; Other",
-     "city": "Neosho",
-     "email": "j\u2022\u2022\u2022@gmail.com",
+     "cargo": "General Freight; Grain/Feed; Dry Bulk",
+     "city": "Fordland",
+     "email": "l\u2022\u2022\u2022@ragingbulltrucking.com",
      "granted": "Dec 4, 2026",
-     "insurer": "GEICO GENERAL INSURANCE COMPANY",
-     "name": "JOSEPH E OGULIN",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-9447",
+     "insurer": "Great West Casualty Co",
+     "name": "RAGING BULL TRUCKING LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-3158",
      "trucks": "1"
     },
     {
@@ -1864,23 +1874,13 @@
      "name": "STRATTY'S HOTSHOT HAULING LLC",
      "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-0184",
      "trucks": "1"
-    },
-    {
-     "cargo": "General Freight; Building Materials; Grain/Feed; Construction; Other",
-     "city": "Salem",
-     "email": "l\u2022\u2022\u2022@gmail.com",
-     "granted": "Dec 4, 2026",
-     "insurer": "Progressive Casualty Insurance Company",
-     "name": "LUNDY TRANSPORT LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-0411",
-     "trucks": "1"
     }
    ],
    "slug": "missouri",
    "top_cities": [
     [
      "Kansas City",
-     13
+     12
     ],
     [
      "Florissant",
@@ -1902,12 +1902,52 @@
    "yesterday": 1
   },
   "MS": {
-   "lapses30d": 17,
-   "last30": 51,
-   "last7": 16,
+   "lapses30d": 16,
+   "last30": 52,
+   "last7": 18,
    "name": "Mississippi",
-   "renewals60d": 61,
+   "renewals60d": 57,
    "sample": [
+    {
+     "cargo": "General Freight",
+     "city": "Starkville",
+     "email": "t\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 6, 2026",
+     "insurer": "BLUE HILL SPECIALTY INSURANCE COMPANY INC",
+     "name": "Tabb Legacy Logistics LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-6738",
+     "trucks": "1"
+    },
+    {
+     "cargo": "General Freight",
+     "city": "Madison",
+     "email": "w\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 6, 2026",
+     "insurer": "",
+     "name": "MILE FOR MILE LOGISTICS LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-3515",
+     "trucks": "1"
+    },
+    {
+     "cargo": "General Freight; Metal Sheets/Coils; Machinery (Large); Beverages; Paper Products; Other",
+     "city": "Pearl",
+     "email": "P\u2022\u2022\u2022@YAHOO.COM",
+     "granted": "Dec 6, 2026",
+     "insurer": "BLUE HILL SPECIALTY INSURANCE COMPANY INC",
+     "name": "Peterson Express Couriers LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-6232",
+     "trucks": "1"
+    },
+    {
+     "cargo": "General Freight",
+     "city": "Meridian",
+     "email": "m\u2022\u2022\u2022@outlook.com",
+     "granted": "Dec 6, 2026",
+     "insurer": "BLUE HILL SPECIALTY INSURANCE COMPANY INC",
+     "name": "Bilal Love",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-7986",
+     "trucks": "17"
+    },
     {
      "cargo": "Grain/Feed; Farm Supplies",
      "city": "Houston",
@@ -1917,46 +1957,6 @@
      "name": "AKINS TRUCKING LLC",
      "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-1630",
      "trucks": "1"
-    },
-    {
-     "cargo": "General Freight",
-     "city": "Jackson",
-     "email": "h\u2022\u2022\u2022@yahoo.com",
-     "granted": "Dec 4, 2026",
-     "insurer": "BLUE HILL SPECIALTY INSURANCE COMPANY INC",
-     "name": "HarleyMarieTruckingLLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-2654",
-     "trucks": "0"
-    },
-    {
-     "cargo": "General Freight",
-     "city": "Canton",
-     "email": "l\u2022\u2022\u2022@gamil.com",
-     "granted": "Dec 4, 2026",
-     "insurer": "GEICO GENERAL INSURANCE COMPANY",
-     "name": "L3LarryLegacyLogistics",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-4714",
-     "trucks": "2"
-    },
-    {
-     "cargo": "General Freight",
-     "city": "Macon",
-     "email": "l\u2022\u2022\u2022@gmail.com",
-     "granted": "Dec 2, 2026",
-     "insurer": "BLUE HILL SPECIALTY INSURANCE COMPANY INC",
-     "name": "True Path Logistics LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-3804",
-     "trucks": "0"
-    },
-    {
-     "cargo": "Building Materials; Construction",
-     "city": "Corinth",
-     "email": "j\u2022\u2022\u2022@tullinc.com",
-     "granted": "Dec 2, 2026",
-     "insurer": "Brierfield Insurance Company",
-     "name": "Tull Logistics, LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-1454",
-     "trucks": "8"
     }
    ],
    "slug": "mississippi",
@@ -1966,26 +1966,26 @@
      7
     ],
     [
-     "Picayune",
-     3
-    ],
-    [
      "Greenville",
      3
     ],
     [
-     "Canton",
+     "Picayune",
+     3
+    ],
+    [
+     "Starkville",
      2
     ],
     [
-     "Corinth",
+     "Madison",
      2
     ]
    ],
-   "yesterday": 0
+   "yesterday": 4
   },
   "MT": {
-   "lapses30d": 3,
+   "lapses30d": 2,
    "last30": 14,
    "last7": 4,
    "name": "Montana",
@@ -2068,21 +2068,21 @@
    "yesterday": 0
   },
   "NC": {
-   "lapses30d": 70,
-   "last30": 199,
-   "last7": 51,
+   "lapses30d": 268,
+   "last30": 188,
+   "last7": 47,
    "name": "North Carolina",
-   "renewals60d": 262,
+   "renewals60d": 255,
    "sample": [
     {
-     "cargo": "General Freight; Other",
-     "city": "Kings Mountain",
-     "email": "r\u2022\u2022\u2022@gmail.com",
-     "granted": "Dec 5, 2026",
+     "cargo": "General Freight",
+     "city": "Gibsonville",
+     "email": "c\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 6, 2026",
      "insurer": "PROGRESSIVE SOUTHEASTERN INSURANCE COMPANY",
-     "name": "Untouchable Transit LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-8036",
-     "trucks": "1"
+     "name": "CMP EXPRESS LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-7624",
+     "trucks": "4"
     },
     {
      "cargo": "",
@@ -2099,7 +2099,7 @@
      "city": "Gastonia",
      "email": "J\u2022\u2022\u2022@ROADCAPTAINLOGISTICS.COM",
      "granted": "Dec 5, 2026",
-     "insurer": "Integon Indemnity Corporation",
+     "insurer": "",
      "name": "Road Captain Logistics",
      "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-9371",
      "trucks": "1"
@@ -2129,7 +2129,7 @@
    "top_cities": [
     [
      "Charlotte",
-     38
+     35
     ],
     [
      "Raleigh",
@@ -2148,15 +2148,25 @@
      6
     ]
    ],
-   "yesterday": 5
+   "yesterday": 1
   },
   "ND": {
    "lapses30d": 7,
    "last30": 17,
-   "last7": 6,
+   "last7": 7,
    "name": "North Dakota",
-   "renewals60d": 30,
+   "renewals60d": 31,
    "sample": [
+    {
+     "cargo": "General Freight; Building Materials; Machinery (Large); Dry Bulk; Construction",
+     "city": "West Fargo",
+     "email": "v\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 6, 2026",
+     "insurer": "Great West Casualty Co",
+     "name": "V5 Transport LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-4254",
+     "trucks": "2"
+    },
     {
      "cargo": "General Freight; Other",
      "city": "Gladstone",
@@ -2189,16 +2199,6 @@
     },
     {
      "cargo": "General Freight",
-     "city": "Fargo",
-     "email": "s\u2022\u2022\u2022@gmail.com",
-     "granted": "Nov 30, 2026",
-     "insurer": "Great West Casualty Co",
-     "name": "FOF Transport LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-7806",
-     "trucks": "1"
-    },
-    {
-     "cargo": "General Freight",
      "city": "Stanley",
      "email": "a\u2022\u2022\u2022@gmail.com",
      "granted": "Nov 30, 2026",
@@ -2219,26 +2219,26 @@
      3
     ],
     [
+     "West Fargo",
+     1
+    ],
+    [
      "Gladstone",
      1
     ],
     [
      "Manvel",
      1
-    ],
-    [
-     "Stanley",
-     1
     ]
    ],
    "yesterday": 1
   },
   "NE": {
-   "lapses30d": 9,
-   "last30": 37,
+   "lapses30d": 6,
+   "last30": 36,
    "last7": 17,
    "name": "Nebraska",
-   "renewals60d": 54,
+   "renewals60d": 55,
    "sample": [
     {
      "cargo": "General Freight",
@@ -2281,14 +2281,14 @@
      "trucks": "4"
     },
     {
-     "cargo": "General Freight; Machinery (Large); Livestock; Grain/Feed; Farm Supplies; Other",
-     "city": "Weeping Water",
-     "email": "a\u2022\u2022\u2022@yahoo.com",
+     "cargo": "",
+     "city": "Kearney",
+     "email": "o\u2022\u2022\u2022@sevenonetransports.com",
      "granted": "Dec 4, 2026",
-     "insurer": "Western Agricultural Insurance Company",
-     "name": "ARM FARM AND CATTLE LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-0151",
-     "trucks": "3"
+     "insurer": "PROGRESSIVE NORTHERN INSURANCE COMPANY",
+     "name": "SevenOne Transports, LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-0375",
+     "trucks": "1"
     }
    ],
    "slug": "nebraska",
@@ -2299,7 +2299,7 @@
     ],
     [
      "Lincoln",
-     6
+     5
     ],
     [
      "Grand Island",
@@ -2314,14 +2314,14 @@
      2
     ]
    ],
-   "yesterday": 4
+   "yesterday": 0
   },
   "NH": {
    "lapses30d": 3,
-   "last30": 15,
-   "last7": 5,
+   "last30": 13,
+   "last7": 4,
    "name": "New Hampshire",
-   "renewals60d": 12,
+   "renewals60d": 11,
    "sample": [
     {
      "cargo": "General Freight",
@@ -2400,21 +2400,21 @@
    "yesterday": 0
   },
   "NJ": {
-   "lapses30d": 67,
-   "last30": 187,
-   "last7": 40,
+   "lapses30d": 57,
+   "last30": 179,
+   "last7": 39,
    "name": "New Jersey",
-   "renewals60d": 207,
+   "renewals60d": 211,
    "sample": [
     {
      "cargo": "General Freight",
-     "city": "Perth Amboy",
-     "email": "J\u2022\u2022\u2022@GMAIL.COM",
+     "city": "Caldwell",
+     "email": "m\u2022\u2022\u2022@gmail.com",
      "granted": "Dec 5, 2026",
      "insurer": "DRIVE NEW JERSEY INSURANCE COMPANY",
-     "name": "JM&JR TRUCKING LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-9540",
-     "trucks": "2"
+     "name": "Freight and logistics LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-1175",
+     "trucks": "1"
     },
     {
      "cargo": "General Freight; Intermodal Containers",
@@ -2438,22 +2438,22 @@
     },
     {
      "cargo": "General Freight",
-     "city": "Caldwell",
-     "email": "m\u2022\u2022\u2022@gmail.com",
+     "city": "Perth Amboy",
+     "email": "J\u2022\u2022\u2022@GMAIL.COM",
      "granted": "Dec 5, 2026",
      "insurer": "DRIVE NEW JERSEY INSURANCE COMPANY",
-     "name": "Freight and logistics LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-1175",
-     "trucks": "1"
+     "name": "JM&JR TRUCKING LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-9540",
+     "trucks": "2"
     },
     {
-     "cargo": "General Freight; Building Materials; Intermodal Containers; Construction",
-     "city": "Nutley",
-     "email": "e\u2022\u2022\u2022@gmail.com",
+     "cargo": "General Freight; Other",
+     "city": "Rahway",
+     "email": "m\u2022\u2022\u2022@gmail.com",
      "granted": "Dec 4, 2026",
-     "insurer": "Universal Casualty Risk Retention Group, Inc",
-     "name": "JEREZ TRUCKING SOLUTIONS LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-2010",
+     "insurer": "American Millennium Insurance Company",
+     "name": "SMARTROAD LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-4878",
      "trucks": "3"
     }
    ],
@@ -2461,7 +2461,7 @@
    "top_cities": [
     [
      "Elizabeth",
-     10
+     9
     ],
     [
      "Paterson",
@@ -2469,7 +2469,7 @@
     ],
     [
      "Newark",
-     7
+     6
     ],
     [
      "Clifton",
@@ -2480,14 +2480,14 @@
      5
     ]
    ],
-   "yesterday": 4
+   "yesterday": 0
   },
   "NM": {
-   "lapses30d": 10,
-   "last30": 28,
-   "last7": 5,
+   "lapses30d": 5,
+   "last30": 27,
+   "last7": 4,
    "name": "New Mexico",
-   "renewals60d": 35,
+   "renewals60d": 34,
    "sample": [
     {
      "cargo": "General Freight; Motor Vehicles",
@@ -2500,16 +2500,6 @@
      "trucks": "1"
     },
     {
-     "cargo": "",
-     "city": "Carlsbad",
-     "email": "a\u2022\u2022\u2022@price-services.com",
-     "granted": "Dec 1, 2026",
-     "insurer": "UNITED FINANCIAL CASUALTY COMPANY",
-     "name": "Price Site Services & Hauling LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-7476",
-     "trucks": "1"
-    },
-    {
      "cargo": "General Freight; Motor Vehicles; Building Materials; Machinery (Large); Oilfield Equipment; Construction",
      "city": "Roswell",
      "email": "f\u2022\u2022\u2022@gmail.com",
@@ -2517,6 +2507,16 @@
      "insurer": "UNITED FINANCIAL CASUALTY COMPANY",
      "name": "Four Leaf Clover Transport LLC",
      "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-8282",
+     "trucks": "1"
+    },
+    {
+     "cargo": "",
+     "city": "Carlsbad",
+     "email": "a\u2022\u2022\u2022@price-services.com",
+     "granted": "Dec 1, 2026",
+     "insurer": "UNITED FINANCIAL CASUALTY COMPANY",
+     "name": "Price Site Services & Hauling LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-7476",
      "trucks": "1"
     },
     {
@@ -2566,12 +2566,32 @@
    "yesterday": 0
   },
   "NV": {
-   "lapses30d": 18,
+   "lapses30d": 23,
    "last30": 45,
-   "last7": 8,
+   "last7": 10,
    "name": "Nevada",
-   "renewals60d": 73,
+   "renewals60d": 75,
    "sample": [
+    {
+     "cargo": "Household Goods",
+     "city": "Las Vegas",
+     "email": "c\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 6, 2026",
+     "insurer": "UNITED FINANCIAL CASUALTY COMPANY",
+     "name": "CORNERSTONE TRANSPORT LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-6625",
+     "trucks": "2"
+    },
+    {
+     "cargo": "General Freight; Household Goods",
+     "city": "Henderson",
+     "email": "N\u2022\u2022\u2022@GMAIL.COM",
+     "granted": "Dec 5, 2026",
+     "insurer": "GEiCO Marine Insurance Company",
+     "name": "NAI EXPRESS LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-7555",
+     "trucks": "2"
+    },
     {
      "cargo": "General Freight",
      "city": "Las Vegas",
@@ -2601,26 +2621,6 @@
      "name": "H&Y TRANSPORT LLC",
      "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-0772",
      "trucks": "1"
-    },
-    {
-     "cargo": "Building Materials; Construction",
-     "city": "Fallon",
-     "email": "m\u2022\u2022\u2022@alfaroengineering.com",
-     "granted": "Dec 2, 2026",
-     "insurer": "UNITED FINANCIAL CASUALTY COMPANY",
-     "name": "ALFARO GENERAL ENGINEERING",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-7270",
-     "trucks": "2"
-    },
-    {
-     "cargo": "General Freight; Building Materials; Construction",
-     "city": "Las Vegas",
-     "email": "k\u2022\u2022\u2022@gmail.com",
-     "granted": "Dec 1, 2026",
-     "insurer": "GEiCO Marine Insurance Company",
-     "name": "Accel Express Logistics LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-4793",
-     "trucks": "2"
     }
    ],
    "slug": "nevada",
@@ -2630,12 +2630,12 @@
      30
     ],
     [
-     "North Las Vegas",
+     "Henderson",
      5
     ],
     [
-     "Henderson",
-     4
+     "North Las Vegas",
+     5
     ],
     [
      "Pahrump",
@@ -2646,14 +2646,14 @@
      2
     ]
    ],
-   "yesterday": 0
+   "yesterday": 1
   },
   "NY": {
-   "lapses30d": 32,
-   "last30": 66,
+   "lapses30d": 50,
+   "last30": 63,
    "last7": 16,
    "name": "New York",
-   "renewals60d": 101,
+   "renewals60d": 99,
    "sample": [
     {
      "cargo": "General Freight",
@@ -2663,26 +2663,6 @@
      "insurer": "PROGRESSIVE PREFERRED INSURANCE CO.",
      "name": "CANOPUS STAR LLC",
      "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-2591",
-     "trucks": "1"
-    },
-    {
-     "cargo": "General Freight",
-     "city": "Weedsport",
-     "email": "m\u2022\u2022\u2022@gmail.com",
-     "granted": "Dec 4, 2026",
-     "insurer": "PROGRESSIVE NORTHWESTERN INS. CO.",
-     "name": "Michael Nelson",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-9071",
-     "trucks": "1"
-    },
-    {
-     "cargo": "General Freight",
-     "city": "Albany",
-     "email": "i\u2022\u2022\u2022@thespxpress.com",
-     "granted": "Dec 4, 2026",
-     "insurer": "NATIONAL CONTINENTAL INS. CO",
-     "name": "STEPHAN RENE ENTERPRISES LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-1276",
      "trucks": "1"
     },
     {
@@ -2697,13 +2677,33 @@
     },
     {
      "cargo": "General Freight",
-     "city": "Buffalo",
-     "email": "a\u2022\u2022\u2022@gmail.com",
-     "granted": "Dec 3, 2026",
-     "insurer": "NATIONAL CONTINENTAL INS. CO",
-     "name": "HERE FOR U LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-0579",
+     "city": "Albany",
+     "email": "i\u2022\u2022\u2022@thespxpress.com",
+     "granted": "Dec 4, 2026",
+     "insurer": "",
+     "name": "STEPHAN RENE ENTERPRISES LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-1276",
      "trucks": "1"
+    },
+    {
+     "cargo": "General Freight",
+     "city": "Weedsport",
+     "email": "m\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 4, 2026",
+     "insurer": "PROGRESSIVE NORTHWESTERN INS. CO.",
+     "name": "Michael Nelson",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-9071",
+     "trucks": "1"
+    },
+    {
+     "cargo": "General Freight",
+     "city": "Mount Sinai",
+     "email": "D\u2022\u2022\u2022@GMAIL.COM",
+     "granted": "Dec 3, 2026",
+     "insurer": "National Specialty Insurance Company",
+     "name": "Dominic's Auto Transport",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-0666",
+     "trucks": "3"
     }
    ],
    "slug": "new-york",
@@ -2729,64 +2729,64 @@
      2
     ]
    ],
-   "yesterday": 1
+   "yesterday": 0
   },
   "OH": {
-   "lapses30d": 68,
-   "last30": 308,
+   "lapses30d": 101,
+   "last30": 300,
    "last7": 87,
    "name": "Ohio",
-   "renewals60d": 418,
+   "renewals60d": 416,
    "sample": [
     {
      "cargo": "General Freight",
      "city": "Tipp City",
-     "email": "T\u2022\u2022\u2022@GMAIL.COM",
-     "granted": "Dec 5, 2026",
+     "email": "r\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 6, 2026",
      "insurer": "PROGRESSIVE PREFERRED INSURANCE CO.",
-     "name": "Titan Heavy Haul LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-2223",
+     "name": "RU LOGISTICS LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-7238",
      "trucks": "1"
     },
     {
      "cargo": "General Freight",
-     "city": "Streetsboro",
-     "email": "S\u2022\u2022\u2022@GMAIL.COM",
-     "granted": "Dec 5, 2026",
-     "insurer": "PROGRESSIVE PREFERRED INSURANCE CO.",
-     "name": "Emilys Way LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-9906",
-     "trucks": "1"
-    },
-    {
-     "cargo": "General Freight",
-     "city": "Toledo",
+     "city": "Malvern",
      "email": "m\u2022\u2022\u2022@gmail.com",
-     "granted": "Dec 5, 2026",
+     "granted": "Dec 6, 2026",
      "insurer": "PROGRESSIVE PREFERRED INSURANCE CO.",
-     "name": "M H FREIGHT LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-3102",
-     "trucks": "1"
+     "name": "ELT Dirt Worx",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-9507",
+     "trucks": "2"
     },
     {
-     "cargo": "Paper Products",
-     "city": "Akron",
-     "email": "T\u2022\u2022\u2022@GMAIL.COM",
-     "granted": "Dec 5, 2026",
+     "cargo": "General Freight",
+     "city": "Columbus",
+     "email": "a\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 6, 2026",
      "insurer": "PROGRESSIVE PREFERRED INSURANCE CO.",
-     "name": "Christopher Lee Turner",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-1277",
+     "name": "Atika Transportation LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-0502",
      "trucks": "1"
     },
     {
      "cargo": "General Freight",
-     "city": "Groveport",
-     "email": "A\u2022\u2022\u2022@DSWLOGISTIC.COM",
-     "granted": "Dec 5, 2026",
+     "city": "Norton",
+     "email": "i\u2022\u2022\u2022@adventurelogisticsgroup.com",
+     "granted": "Dec 6, 2026",
      "insurer": "PROGRESSIVE PREFERRED INSURANCE CO.",
-     "name": "DSW LOGISTIC LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-9747",
-     "trucks": "3"
+     "name": "Adventure Logistics Group LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-9441",
+     "trucks": "1"
+    },
+    {
+     "cargo": "General Freight",
+     "city": "Cincinnati",
+     "email": "g\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 6, 2026",
+     "insurer": "PROGRESSIVE PREFERRED INSURANCE CO.",
+     "name": "Golden Wing LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-7110",
+     "trucks": "1"
     }
    ],
    "slug": "ohio",
@@ -2801,26 +2801,56 @@
     ],
     [
      "Dayton",
-     19
+     17
     ],
     [
      "Loveland",
      17
     ],
     [
-     "Cleveland",
-     13
+     "Mason",
+     12
     ]
    ],
-   "yesterday": 11
+   "yesterday": 5
   },
   "OK": {
-   "lapses30d": 28,
-   "last30": 49,
-   "last7": 11,
+   "lapses30d": 21,
+   "last30": 46,
+   "last7": 14,
    "name": "Oklahoma",
-   "renewals60d": 70,
+   "renewals60d": 69,
    "sample": [
+    {
+     "cargo": "Drive/Tow Vehicles; Other",
+     "city": "Mcalester",
+     "email": "b\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 6, 2026",
+     "insurer": "PROGRESSIVE NORTHERN INSURANCE COMPANY",
+     "name": "Blackbird Transport and Recovery LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-9203",
+     "trucks": "2"
+    },
+    {
+     "cargo": "General Freight",
+     "city": "Oklahoma City",
+     "email": "f\u2022\u2022\u2022@gmai.com",
+     "granted": "Dec 6, 2026",
+     "insurer": "GEiCO Marine Insurance Company",
+     "name": "Fast line hauling llc",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-5267",
+     "trucks": "1"
+    },
+    {
+     "cargo": "Other",
+     "city": "Antlers",
+     "email": "s\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 6, 2026",
+     "insurer": "PROGRESSIVE NORTHERN INSURANCE COMPANY",
+     "name": "Steve Lumpkin Trucking LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-0018",
+     "trucks": "2"
+    },
     {
      "cargo": "General Freight; Other",
      "city": "Ada",
@@ -2840,43 +2870,13 @@
      "name": "ADTL LLC",
      "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-5678",
      "trucks": "1"
-    },
-    {
-     "cargo": "General Freight; Household Goods; Building Materials; Intermodal Containers; Construction",
-     "city": "Pauls Valley",
-     "email": "j\u2022\u2022\u2022@gmail.com",
-     "granted": "Dec 3, 2026",
-     "insurer": "PROGRESSIVE NORTHERN INSURANCE COMPANY",
-     "name": "J V Transport LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-2343",
-     "trucks": "2"
-    },
-    {
-     "cargo": "Metal Sheets/Coils; Machinery (Large); Paper Products",
-     "city": "Oklahoma City",
-     "email": "m\u2022\u2022\u2022@gmail.com",
-     "granted": "Dec 3, 2026",
-     "insurer": "PROGRESSIVE NORTHERN INSURANCE COMPANY",
-     "name": "A-1 General contractor llc",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-0537",
-     "trucks": "2"
-    },
-    {
-     "cargo": "General Freight",
-     "city": "Blackwell",
-     "email": "J\u2022\u2022\u2022@YAHOO.COM",
-     "granted": "Dec 3, 2026",
-     "insurer": "PROGRESSIVE NORTHERN INSURANCE COMPANY",
-     "name": "LICE TRANSPORT LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-3463",
-     "trucks": "1"
     }
    ],
    "slug": "oklahoma",
    "top_cities": [
     [
      "Oklahoma City",
-     7
+     8
     ],
     [
      "Enid",
@@ -2887,23 +2887,33 @@
      3
     ],
     [
-     "Ada",
+     "Collinsville",
      2
     ],
     [
-     "Mounds",
+     "Kingfisher",
      2
     ]
    ],
-   "yesterday": 1
+   "yesterday": 3
   },
   "OR": {
    "lapses30d": 14,
-   "last30": 38,
-   "last7": 10,
+   "last30": 39,
+   "last7": 11,
    "name": "Oregon",
-   "renewals60d": 72,
+   "renewals60d": 73,
    "sample": [
+    {
+     "cargo": "General Freight",
+     "city": "Portland",
+     "email": "o\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 6, 2026",
+     "insurer": "ARTISAN & TRUCKERS CASUALTY COMPANY",
+     "name": "OBO EXPRESSO LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-0074",
+     "trucks": "2"
+    },
     {
      "cargo": "General Freight",
      "city": "Beaverton",
@@ -2943,23 +2953,13 @@
      "name": "Sosa Precision Enterprise, LLC",
      "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-3130",
      "trucks": "1"
-    },
-    {
-     "cargo": "General Freight; Other",
-     "city": "Portland",
-     "email": "r\u2022\u2022\u2022@gmail.com",
-     "granted": "Dec 2, 2026",
-     "insurer": "ARTISAN & TRUCKERS CASUALTY COMPANY",
-     "name": "RAZIA TRUCKING LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-4209",
-     "trucks": "2"
     }
    ],
    "slug": "oregon",
    "top_cities": [
     [
      "Portland",
-     12
+     13
     ],
     [
      "Salem",
@@ -2978,43 +2978,43 @@
      2
     ]
    ],
-   "yesterday": 2
+   "yesterday": 1
   },
   "PA": {
-   "lapses30d": 79,
-   "last30": 281,
-   "last7": 71,
+   "lapses30d": 98,
+   "last30": 274,
+   "last7": 66,
    "name": "Pennsylvania",
-   "renewals60d": 390,
+   "renewals60d": 398,
    "sample": [
     {
-     "cargo": "Motor Vehicles",
-     "city": "King Of Prussia",
+     "cargo": "General Freight; Building Materials; Construction",
+     "city": "Pottstown",
+     "email": "p\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 6, 2026",
+     "insurer": "Agency Insurance Company of Maryland, Inc",
+     "name": "PANDO SILVA TRUCKING LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-8479",
+     "trucks": "1"
+    },
+    {
+     "cargo": "Building Materials; Construction",
+     "city": "East Stroudsburg",
      "email": "s\u2022\u2022\u2022@gmail.com",
-     "granted": "Dec 5, 2026",
-     "insurer": "UNITED FINANCIAL CASUALTY COMPANY",
-     "name": "SAFER TOWING LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-6066",
+     "granted": "Dec 6, 2026",
+     "insurer": "OOIDA Risk Retention Group, Inc.",
+     "name": "Real Snowman LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-2603",
      "trucks": "1"
     },
     {
      "cargo": "General Freight",
-     "city": "Erie",
-     "email": "u\u2022\u2022\u2022@danforce.ca",
-     "granted": "Dec 5, 2026",
+     "city": "Pittsburgh",
+     "email": "I\u2022\u2022\u2022@GMAIL.COM",
+     "granted": "Dec 6, 2026",
      "insurer": "GEiCO Marine Insurance Company",
-     "name": "DAN FORCE LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-9350",
-     "trucks": "1"
-    },
-    {
-     "cargo": "General Freight",
-     "city": "Philadelphia",
-     "email": "V\u2022\u2022\u2022@GMAIL.COM",
-     "granted": "Dec 5, 2026",
-     "insurer": "GEiCO Marine Insurance Company",
-     "name": "VECTORLINE FREIGHT LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-1616",
+     "name": "IRONWAY LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-4525",
      "trucks": "1"
     },
     {
@@ -3028,13 +3028,13 @@
      "trucks": "1"
     },
     {
-     "cargo": "General Freight; Household Goods",
-     "city": "Allentown",
-     "email": "c\u2022\u2022\u2022@gmail.com",
+     "cargo": "General Freight",
+     "city": "Hazleton",
+     "email": "W\u2022\u2022\u2022@YAHOO.COM",
      "granted": "Dec 5, 2026",
      "insurer": "UNITED FINANCIAL CASUALTY COMPANY",
-     "name": "CUSTODIO TRANSPORTATION LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-2812",
+     "name": "WILL'S LOGISTICS CORP",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-6169",
      "trucks": "2"
     }
    ],
@@ -3042,34 +3042,44 @@
    "top_cities": [
     [
      "Philadelphia",
-     71
+     68
     ],
     [
      "Allentown",
      15
     ],
     [
-     "Reading",
-     11
+     "Pittsburgh",
+     10
     ],
     [
-     "Pittsburgh",
+     "Hazleton",
      9
     ],
     [
-     "Wilkes Barre",
+     "Reading",
      9
     ]
    ],
-   "yesterday": 7
+   "yesterday": 3
   },
   "RI": {
-   "lapses30d": 4,
-   "last30": 11,
-   "last7": 3,
+   "lapses30d": 5,
+   "last30": 12,
+   "last7": 4,
    "name": "Rhode Island",
    "renewals60d": 10,
    "sample": [
+    {
+     "cargo": "General Freight",
+     "city": "Johnston",
+     "email": "s\u2022\u2022\u2022@yahoo.com",
+     "granted": "Dec 6, 2026",
+     "insurer": "UNITED FINANCIAL CASUALTY COMPANY",
+     "name": "SP Logistics LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-3029",
+     "trucks": "2"
+    },
     {
      "cargo": "Drive/Tow Vehicles",
      "city": "Providence",
@@ -3109,16 +3119,6 @@
      "name": "CARDAN TRANSPORTATION LP",
      "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-8388",
      "trucks": "1"
-    },
-    {
-     "cargo": "General Freight",
-     "city": "Providence",
-     "email": "m\u2022\u2022\u2022@gmail.com",
-     "granted": "Nov 18, 2026",
-     "insurer": "UNITED FINANCIAL CASUALTY COMPANY",
-     "name": "Menendez Express Solution LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-2173",
-     "trucks": "1"
     }
    ],
    "slug": "rhode-island",
@@ -3126,6 +3126,10 @@
     [
      "Providence",
      4
+    ],
+    [
+     "Johnston",
+     2
     ],
     [
      "Pawtucket",
@@ -3138,20 +3142,16 @@
     [
      "Lincoln",
      1
-    ],
-    [
-     "North Providence",
-     1
     ]
    ],
    "yesterday": 1
   },
   "SC": {
-   "lapses30d": 30,
-   "last30": 88,
-   "last7": 26,
+   "lapses30d": 36,
+   "last30": 82,
+   "last7": 24,
    "name": "South Carolina",
-   "renewals60d": 97,
+   "renewals60d": 98,
    "sample": [
     {
      "cargo": "General Freight; Household Goods",
@@ -3164,16 +3164,6 @@
      "trucks": "2"
     },
     {
-     "cargo": "General Freight; Intermodal Containers; Dry Bulk; Other",
-     "city": "Florence",
-     "email": "k\u2022\u2022\u2022@gmail.com",
-     "granted": "Dec 5, 2026",
-     "insurer": "GEiCO Marine Insurance Company",
-     "name": "AIRE WHEELS LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-8334",
-     "trucks": "1"
-    },
-    {
      "cargo": "General Freight",
      "city": "Anderson",
      "email": "O\u2022\u2022\u2022@GOLDLINEFREIGHTLLC.COM",
@@ -3184,31 +3174,41 @@
      "trucks": "1"
     },
     {
-     "cargo": "Grain/Feed; Farm Supplies; Other",
-     "city": "Moncks Corner",
-     "email": "a\u2022\u2022\u2022@gmail.com",
+     "cargo": "General Freight; Intermodal Containers; Dry Bulk; Other",
+     "city": "Florence",
+     "email": "k\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 5, 2026",
+     "insurer": "GEiCO Marine Insurance Company",
+     "name": "AIRE WHEELS LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-8334",
+     "trucks": "1"
+    },
+    {
+     "cargo": "General Freight; Metal Sheets/Coils; Logs/Poles/Beams; Machinery (Large); Dry Bulk",
+     "city": "Spartanburg",
+     "email": "t\u2022\u2022\u2022@gmail.com",
      "granted": "Dec 4, 2026",
      "insurer": "GEiCO Marine Insurance Company",
-     "name": "ALL AROUND HAULING LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-8221",
+     "name": "UPSTATE OPERATIONS LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-7624",
      "trucks": "3"
     },
     {
-     "cargo": "General Freight",
-     "city": "Johnston",
-     "email": "r\u2022\u2022\u2022@gmail.com",
+     "cargo": "Building Materials; Construction; Other",
+     "city": "Ridgeland",
+     "email": "o\u2022\u2022\u2022@gmail.com",
      "granted": "Dec 4, 2026",
-     "insurer": "PROGRESSIVE NORTHERN INSURANCE COMPANY",
-     "name": "RTB TRANSPORT LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-1001",
-     "trucks": "1"
+     "insurer": "ZURICH AMERICAN INSURANCE COMPANY",
+     "name": "Okatie Recycled Concrete LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-3677",
+     "trucks": "5"
     }
    ],
    "slug": "south-carolina",
    "top_cities": [
     [
      "Columbia",
-     8
+     7
     ],
     [
      "Greer",
@@ -3227,14 +3227,14 @@
      3
     ]
    ],
-   "yesterday": 3
+   "yesterday": 0
   },
   "SD": {
    "lapses30d": 6,
    "last30": 12,
    "last7": 1,
    "name": "South Dakota",
-   "renewals60d": 21,
+   "renewals60d": 20,
    "sample": [
     {
      "cargo": "General Freight; Meat; Refrigerated Food",
@@ -3247,16 +3247,6 @@
      "trucks": "1"
     },
     {
-     "cargo": "General Freight",
-     "city": "Sioux Falls",
-     "email": "t\u2022\u2022\u2022@gmail.com",
-     "granted": "Nov 28, 2026",
-     "insurer": "Accredited Specialty Insurance Company",
-     "name": "T & T LOGISTICS LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-8732",
-     "trucks": "1"
-    },
-    {
      "cargo": "Livestock; Grain/Feed; Farm Supplies; Other",
      "city": "Valley Springs",
      "email": "k\u2022\u2022\u2022@icloud.com",
@@ -3264,6 +3254,16 @@
      "insurer": "Farm Bureau Property and Casualty Insurance Company",
      "name": "KJT TRUCKING LLC",
      "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-3632",
+     "trucks": "1"
+    },
+    {
+     "cargo": "General Freight",
+     "city": "Sioux Falls",
+     "email": "t\u2022\u2022\u2022@gmail.com",
+     "granted": "Nov 28, 2026",
+     "insurer": "Accredited Specialty Insurance Company",
+     "name": "T & T LOGISTICS LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-8732",
      "trucks": "1"
     },
     {
@@ -3313,12 +3313,32 @@
    "yesterday": 0
   },
   "TN": {
-   "lapses30d": 43,
-   "last30": 123,
+   "lapses30d": 38,
+   "last30": 117,
    "last7": 36,
    "name": "Tennessee",
-   "renewals60d": 115,
+   "renewals60d": 118,
    "sample": [
+    {
+     "cargo": "General Freight",
+     "city": "Martin",
+     "email": "q\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 6, 2026",
+     "insurer": "PROGRESSIVE HAWAII INSURANCE CORP",
+     "name": "Q & M Transport LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-0880",
+     "trucks": "1"
+    },
+    {
+     "cargo": "General Freight; Household Goods; Other",
+     "city": "Nashville",
+     "email": "p\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 6, 2026",
+     "insurer": "PROGRESSIVE HAWAII INSURANCE CORP",
+     "name": "Power Through Transport LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-1741",
+     "trucks": "2"
+    },
     {
      "cargo": "General Freight; Meat; Refrigerated Food",
      "city": "Memphis",
@@ -3331,23 +3351,13 @@
     },
     {
      "cargo": "General Freight",
-     "city": "Antioch",
-     "email": "l\u2022\u2022\u2022@gmail.com",
+     "city": "Mount Juliet",
+     "email": "M\u2022\u2022\u2022@OUTLOOK.COM",
      "granted": "Dec 4, 2026",
-     "insurer": "PROGRESSIVE HAWAII INSURANCE CORP",
-     "name": "Sian Sing",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-0478",
+     "insurer": "GEiCO Marine Insurance Company",
+     "name": "MUNA LOGISTICS, INC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-9378",
      "trucks": "1"
-    },
-    {
-     "cargo": "General Freight",
-     "city": "Bartlett",
-     "email": "i\u2022\u2022\u2022@f-kglobalsolutionsllc.com",
-     "granted": "Dec 4, 2026",
-     "insurer": "PROGRESSIVE HAWAII INSURANCE CORP",
-     "name": "F&K Global Solutions LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-3232",
-     "trucks": "3"
     },
     {
      "cargo": "General Freight",
@@ -3358,27 +3368,17 @@
      "name": "BD LOGISITCS",
      "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-1365",
      "trucks": "0"
-    },
-    {
-     "cargo": "General Freight; Metal Sheets/Coils; Logs/Poles/Beams; Building Materials; Machinery (Large); Fresh Produce; Intermodal Containers; Oilfield Equipment; Livestock; Grain/Feed; Coal/Coke; Meat; Garbage/Refuse; U.S. Mail; Dry Bulk; Refrigerated Food; Beverages; Paper Products; Utilities; Farm Supplies; Construction; Water Well; Other",
-     "city": "Woodbury",
-     "email": "m\u2022\u2022\u2022@yahoo.com",
-     "granted": "Dec 4, 2026",
-     "insurer": "Accredited Specialty Insurance Company",
-     "name": "MABRINKLEY FAMILY ENTERPRISES LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-4181",
-     "trucks": "25"
     }
    ],
    "slug": "tennessee",
    "top_cities": [
     [
      "Memphis",
-     22
+     21
     ],
     [
      "Nashville",
-     16
+     17
     ],
     [
      "Antioch",
@@ -3390,66 +3390,66 @@
     ],
     [
      "Knoxville",
-     5
+     4
     ]
    ],
-   "yesterday": 1
+   "yesterday": 2
   },
   "TX": {
-   "lapses30d": 242,
-   "last30": 629,
-   "last7": 158,
+   "lapses30d": 284,
+   "last30": 621,
+   "last7": 156,
    "name": "Texas",
-   "renewals60d": 1100,
+   "renewals60d": 1111,
    "sample": [
     {
-     "cargo": "Machinery (Large); Oilfield Equipment",
-     "city": "Lexington",
-     "email": "m\u2022\u2022\u2022@hotmail.com",
-     "granted": "Dec 5, 2026",
-     "insurer": "PROGRESSIVE COUNTY MUTUAL",
-     "name": "DEREK TREY SCHUMPERT",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-7888",
-     "trucks": "3"
-    },
-    {
-     "cargo": "General Freight; Other",
-     "city": "Odessa",
-     "email": "l\u2022\u2022\u2022@gmail.com",
-     "granted": "Dec 5, 2026",
-     "insurer": "PROGRESSIVE COUNTY MUTUAL",
-     "name": "LUCKY 7 TRANSPORT LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-8023",
+     "cargo": "General Freight; Machinery (Large); Dry Bulk; Other",
+     "city": "El Paso",
+     "email": "p\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 6, 2026",
+     "insurer": "Highlander Specialty Insurance Company",
+     "name": "XLINE TRANSPORT INC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-0545",
      "trucks": "1"
     },
     {
-     "cargo": "Dry Bulk; Other",
+     "cargo": "General Freight",
      "city": "Houston",
-     "email": "l\u2022\u2022\u2022@gmail.com",
-     "granted": "Dec 5, 2026",
-     "insurer": "PROGRESSIVE COUNTY MUTUAL",
-     "name": "LOAD MASTERS USA INC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-3080",
+     "email": "r\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 6, 2026",
+     "insurer": "Professional Transportation Risk Retention Group, Inc.",
+     "name": "Rosen Xpress LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-5111",
+     "trucks": "2"
+    },
+    {
+     "cargo": "Water Well",
+     "city": "Dalhart",
+     "email": "l\u2022\u2022\u2022@swagewellsolutions.com",
+     "granted": "Dec 6, 2026",
+     "insurer": "Federated Mutual Insurance Company",
+     "name": "4W Ventures, LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-1731",
+     "trucks": "1"
+    },
+    {
+     "cargo": "General Freight",
+     "city": "Round Rock",
+     "email": "t\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 6, 2026",
+     "insurer": "GEICO County Mutual Insurance Company",
+     "name": "TD FREIGHT LINES LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-1332",
      "trucks": "2"
     },
     {
      "cargo": "General Freight",
-     "city": "Laredo",
-     "email": "7\u2022\u2022\u2022@gmail.com",
-     "granted": "Dec 5, 2026",
-     "insurer": "PROGRESSIVE COUNTY MUTUAL",
-     "name": "7 GEMS SERVICES LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-5725",
-     "trucks": "3"
-    },
-    {
-     "cargo": "General Freight",
-     "city": "Brownsville",
-     "email": "A\u2022\u2022\u2022@GMAIL.COM",
-     "granted": "Dec 5, 2026",
-     "insurer": "PROGRESSIVE COUNTY MUTUAL",
-     "name": "ARLO Transport LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-3657",
+     "city": "El Paso",
+     "email": "p\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 6, 2026",
+     "insurer": "Commodore Risk Retention Group, Inc.",
+     "name": "PVA TRANSPORTATION LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-6224",
      "trucks": "1"
     }
    ],
@@ -3457,7 +3457,7 @@
    "top_cities": [
     [
      "Houston",
-     92
+     93
     ],
     [
      "Dallas",
@@ -3469,22 +3469,42 @@
     ],
     [
      "Laredo",
-     26
+     25
     ],
     [
      "Fort Worth",
      20
     ]
    ],
-   "yesterday": 14
+   "yesterday": 8
   },
   "UT": {
    "lapses30d": 14,
    "last30": 46,
-   "last7": 19,
+   "last7": 21,
    "name": "Utah",
-   "renewals60d": 85,
+   "renewals60d": 86,
    "sample": [
+    {
+     "cargo": "General Freight; Motor Vehicles; Building Materials; Meat; Refrigerated Food; Construction; Other",
+     "city": "Magna",
+     "email": "j\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 6, 2026",
+     "insurer": "UNITED FINANCIAL CASUALTY COMPANY",
+     "name": "Greens Bull Horn Trucking LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-5778",
+     "trucks": "1"
+    },
+    {
+     "cargo": "General Freight",
+     "city": "Midvale",
+     "email": "i\u2022\u2022\u2022@landfreightllc.com",
+     "granted": "Dec 6, 2026",
+     "insurer": "UNITED FINANCIAL CASUALTY COMPANY",
+     "name": "land freight",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-5054",
+     "trucks": "1"
+    },
     {
      "cargo": "General Freight; Other",
      "city": "Roy",
@@ -3493,26 +3513,6 @@
      "insurer": "UNITED FINANCIAL CASUALTY COMPANY",
      "name": "Hauling Hale LLC",
      "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-0720",
-     "trucks": "1"
-    },
-    {
-     "cargo": "General Freight; Motor Vehicles; Drive/Tow Vehicles; Meat; U.S. Mail; Refrigerated Food; Beverages; Paper Products; Utilities; Other",
-     "city": "Washington",
-     "email": "z\u2022\u2022\u2022@gmail.com",
-     "granted": "Dec 4, 2026",
-     "insurer": "Star Mutual RRG",
-     "name": "IZ MAIMO LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-8663",
-     "trucks": "1"
-    },
-    {
-     "cargo": "General Freight",
-     "city": "Saint George",
-     "email": "i\u2022\u2022\u2022@adriamile.com",
-     "granted": "Dec 4, 2026",
-     "insurer": "UNITED FINANCIAL CASUALTY COMPANY",
-     "name": "ADRIA MILE LOGISTICS LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-9811",
      "trucks": "1"
     },
     {
@@ -3526,14 +3526,14 @@
      "trucks": "1"
     },
     {
-     "cargo": "General Freight",
-     "city": "Gunnison",
-     "email": "b\u2022\u2022\u2022@gmail.com",
+     "cargo": "General Freight; Motor Vehicles; Drive/Tow Vehicles; Meat; U.S. Mail; Refrigerated Food; Beverages; Paper Products; Utilities; Other",
+     "city": "Washington",
+     "email": "z\u2022\u2022\u2022@gmail.com",
      "granted": "Dec 4, 2026",
-     "insurer": "UNITED FINANCIAL CASUALTY COMPANY",
-     "name": "BLACKTOP TRANSPORT LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-9505",
-     "trucks": "2"
+     "insurer": "Star Mutual RRG",
+     "name": "IZ MAIMO LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-8663",
+     "trucks": "1"
     }
    ],
    "slug": "utah",
@@ -3544,7 +3544,7 @@
     ],
     [
      "Midvale",
-     4
+     5
     ],
     [
      "West Jordan",
@@ -3559,64 +3559,64 @@
      2
     ]
    ],
-   "yesterday": 1
+   "yesterday": 2
   },
   "VA": {
-   "lapses30d": 39,
-   "last30": 89,
-   "last7": 22,
+   "lapses30d": 34,
+   "last30": 88,
+   "last7": 24,
    "name": "Virginia",
-   "renewals60d": 105,
+   "renewals60d": 106,
    "sample": [
     {
      "cargo": "Motor Vehicles",
-     "city": "Leesburg",
-     "email": "s\u2022\u2022\u2022@iettransport.com",
-     "granted": "Dec 5, 2026",
+     "city": "Virginia Beach",
+     "email": "L\u2022\u2022\u2022@GMAIL.COM",
+     "granted": "Dec 6, 2026",
      "insurer": "PROGRESSIVE NORTHERN INSURANCE COMPANY",
-     "name": "INTELLIGENT EXPEDITED TRANSPORT LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-0059",
+     "name": "larby llc",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-9550",
      "trucks": "2"
     },
     {
      "cargo": "General Freight",
-     "city": "Ashburn",
-     "email": "h\u2022\u2022\u2022@gmail.com",
-     "granted": "Dec 5, 2026",
-     "insurer": "Agency Insurance Company of Maryland, Inc",
-     "name": "HSM global LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-0110",
+     "city": "Clifton",
+     "email": "6\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 6, 2026",
+     "insurer": "PROGRESSIVE NORTHERN INSURANCE COMPANY",
+     "name": "66EXPRESS LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-8888",
      "trucks": "1"
     },
     {
-     "cargo": "General Freight; Other",
-     "city": "Burke",
-     "email": "k\u2022\u2022\u2022@outsetlogistics.com",
-     "granted": "Dec 5, 2026",
-     "insurer": "Accredited Specialty Insurance Company",
-     "name": "outset logistics LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-6828",
-     "trucks": "2"
+     "cargo": "",
+     "city": "Virginia Beach",
+     "email": "t\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 6, 2026",
+     "insurer": "PROGRESSIVE NORTHERN INSURANCE COMPANY",
+     "name": "Turner Secure Relay, LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-3609",
+     "trucks": "1"
+    },
+    {
+     "cargo": "General Freight",
+     "city": "South Chesterfield",
+     "email": "h\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 6, 2026",
+     "insurer": "PROGRESSIVE NORTHERN INSURANCE COMPANY",
+     "name": "HOOPER HAULING AND LOGISTICS LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-4958",
+     "trucks": "1"
     },
     {
      "cargo": "General Freight; Household Goods; Motor Vehicles; Other",
      "city": "Fredericksburg",
      "email": "c\u2022\u2022\u2022@aol.com",
      "granted": "Dec 5, 2026",
-     "insurer": "CorePointe Insurance Company",
+     "insurer": "",
      "name": "AGAP EXPRESS INC",
      "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-3644",
      "trucks": "4"
-    },
-    {
-     "cargo": "General Freight; Household Goods; Other",
-     "city": "Reston",
-     "email": "w\u2022\u2022\u2022@icloud.com",
-     "granted": "Dec 4, 2026",
-     "insurer": "GEICO GENERAL INSURANCE COMPANY",
-     "name": "MRSW LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-4046",
-     "trucks": "2"
     }
    ],
    "slug": "virginia",
@@ -3686,21 +3686,21 @@
    "yesterday": 0
   },
   "WA": {
-   "lapses30d": 33,
-   "last30": 85,
+   "lapses30d": 36,
+   "last30": 80,
    "last7": 19,
    "name": "Washington",
-   "renewals60d": 151,
+   "renewals60d": 152,
    "sample": [
     {
-     "cargo": "General Freight; Intermodal Containers",
-     "city": "Yakima",
-     "email": "s\u2022\u2022\u2022@gmail.com",
-     "granted": "Dec 5, 2026",
+     "cargo": "General Freight",
+     "city": "Redmond",
+     "email": "k\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 6, 2026",
      "insurer": "UNITED FINANCIAL CASUALTY COMPANY",
-     "name": "Sanchez Trucking LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-8114",
-     "trucks": "2"
+     "name": "KANKKON LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-3772",
+     "trucks": "1"
     },
     {
      "cargo": "General Freight",
@@ -3713,23 +3713,23 @@
      "trucks": "1"
     },
     {
-     "cargo": "General Freight",
-     "city": "Lacey",
-     "email": "b\u2022\u2022\u2022@gmail.com",
-     "granted": "Dec 4, 2026",
+     "cargo": "General Freight; Intermodal Containers",
+     "city": "Yakima",
+     "email": "s\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 5, 2026",
      "insurer": "UNITED FINANCIAL CASUALTY COMPANY",
-     "name": "Brissita Transport LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-2402",
+     "name": "Sanchez Trucking LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-8114",
      "trucks": "2"
     },
     {
-     "cargo": "General Freight",
-     "city": "Seatac",
-     "email": "m\u2022\u2022\u2022@gmail.com",
+     "cargo": "U.S. Mail; Beverages",
+     "city": "Tacoma",
+     "email": "x\u2022\u2022\u2022@gmail.com",
      "granted": "Dec 4, 2026",
      "insurer": "UNITED FINANCIAL CASUALTY COMPANY",
-     "name": "FRONT TRANSPORTATION LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-4402",
+     "name": "XS Transport LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-3571",
      "trucks": "1"
     },
     {
@@ -3751,7 +3751,7 @@
     ],
     [
      "Seattle",
-     7
+     6
     ],
     [
      "Auburn",
@@ -3759,21 +3759,21 @@
     ],
     [
      "Tacoma",
-     4
+     3
     ],
     [
-     "Kent",
-     4
+     "Renton",
+     3
     ]
    ],
-   "yesterday": 2
+   "yesterday": 1
   },
   "WI": {
-   "lapses30d": 17,
-   "last30": 57,
+   "lapses30d": 15,
+   "last30": 55,
    "last7": 22,
    "name": "Wisconsin",
-   "renewals60d": 88,
+   "renewals60d": 87,
    "sample": [
     {
      "cargo": "General Freight; Motor Vehicles; Drive/Tow Vehicles",
@@ -3787,22 +3787,12 @@
     },
     {
      "cargo": "General Freight",
-     "city": "Milwaukee",
-     "email": "R\u2022\u2022\u2022@GMAIL.COM",
-     "granted": "Dec 4, 2026",
-     "insurer": "ARTISAN & TRUCKERS CASUALTY COMPANY",
-     "name": "VART CAM Transport LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-7193",
-     "trucks": "2"
-    },
-    {
-     "cargo": "Building Materials; Construction; Other",
-     "city": "Burlington",
-     "email": "d\u2022\u2022\u2022@gmail.com",
-     "granted": "Dec 4, 2026",
-     "insurer": "Pekin Insurance Co.",
-     "name": "D.C. McCawley Trucking LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-5640",
+     "city": "Mount Pleasant",
+     "email": "A\u2022\u2022\u2022@ESKALOGISTICLLC.COM",
+     "granted": "Dec 5, 2026",
+     "insurer": "GEiCO Marine Insurance Company",
+     "name": "ESKA LOGISTIC LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-9192",
      "trucks": "1"
     },
     {
@@ -3816,13 +3806,23 @@
      "trucks": "1"
     },
     {
-     "cargo": "Household Goods",
-     "city": "Milwaukee",
-     "email": "m\u2022\u2022\u2022@gmail.com",
+     "cargo": "Building Materials; Construction; Other",
+     "city": "Burlington",
+     "email": "d\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 4, 2026",
+     "insurer": "Pekin Insurance Co.",
+     "name": "D.C. McCawley Trucking LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-5640",
+     "trucks": "1"
+    },
+    {
+     "cargo": "General Freight; U.S. Mail",
+     "city": "Madison",
+     "email": "q\u2022\u2022\u2022@gmail.com",
      "granted": "Dec 4, 2026",
      "insurer": "ARTISAN & TRUCKERS CASUALTY COMPANY",
-     "name": "Speedy Transport MKE LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-2357",
+     "name": "Q Express LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-2966",
      "trucks": "2"
     }
    ],
@@ -3833,23 +3833,23 @@
      12
     ],
     [
-     "Racine",
-     4
-    ],
-    [
      "Green Bay",
      3
     ],
     [
-     "South Milwaukee",
+     "Racine",
      3
     ],
     [
      "Madison",
      2
+    ],
+    [
+     "Saint Francis",
+     2
     ]
    ],
-   "yesterday": 1
+   "yesterday": 0
   },
   "WV": {
    "lapses30d": 5,
@@ -3860,13 +3860,13 @@
    "sample": [
     {
      "cargo": "General Freight",
-     "city": "Charleston",
-     "email": "j\u2022\u2022\u2022@gmail.com",
+     "city": "Falling Waters",
+     "email": "g\u2022\u2022\u2022@gmail.com",
      "granted": "Dec 1, 2026",
      "insurer": "PROGRESSIVE CLASSIC INSURANCE COMPANY",
-     "name": "WAYFARE TRANSPORT LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-9850",
-     "trucks": "1"
+     "name": "Guillaume Freight Transport, LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-1492",
+     "trucks": "2"
     },
     {
      "cargo": "General Freight; Building Materials; Machinery (Large); Dry Bulk; Construction; Other",
@@ -3880,13 +3880,13 @@
     },
     {
      "cargo": "General Freight",
-     "city": "Falling Waters",
-     "email": "g\u2022\u2022\u2022@gmail.com",
+     "city": "Charleston",
+     "email": "j\u2022\u2022\u2022@gmail.com",
      "granted": "Dec 1, 2026",
      "insurer": "PROGRESSIVE CLASSIC INSURANCE COMPANY",
-     "name": "Guillaume Freight Transport, LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-1492",
-     "trucks": "2"
+     "name": "WAYFARE TRANSPORT LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-9850",
+     "trucks": "1"
     },
     {
      "cargo": "General Freight; Metal Sheets/Coils; Motor Vehicles; Logs/Poles/Beams; Machinery (Large)",
@@ -3916,7 +3916,7 @@
      2
     ],
     [
-     "Charleston",
+     "Falling Waters",
      1
     ],
     [
@@ -3924,7 +3924,7 @@
      1
     ],
     [
-     "Falling Waters",
+     "Charleston",
      1
     ],
     [
@@ -3936,11 +3936,21 @@
   },
   "WY": {
    "lapses30d": 10,
-   "last30": 16,
+   "last30": 17,
    "last7": 5,
    "name": "Wyoming",
    "renewals60d": 22,
    "sample": [
+    {
+     "cargo": "Grain/Feed; Other",
+     "city": "Wheatland",
+     "email": "m\u2022\u2022\u2022@gmail.com",
+     "granted": "Dec 6, 2026",
+     "insurer": "ARTISAN & TRUCKERS CASUALTY COMPANY",
+     "name": "W DIAMOND LLC",
+     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-8247",
+     "trucks": "1"
+    },
     {
      "cargo": "General Freight; Other",
      "city": "Gillette",
@@ -3980,16 +3990,6 @@
      "name": "I-80 TOWING OF WYOMING L.L.C.",
      "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-8181",
      "trucks": "22"
-    },
-    {
-     "cargo": "General Freight; Machinery (Large); Oilfield Equipment; Livestock; Grain/Feed; Other",
-     "city": "Gillette",
-     "email": "t\u2022\u2022\u2022@gmail.com",
-     "granted": "Nov 29, 2026",
-     "insurer": "ARTISAN & TRUCKERS CASUALTY COMPANY",
-     "name": "TW TRANSPORT LLC",
-     "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-0052",
-     "trucks": "3"
     }
    ],
    "slug": "wyoming",
@@ -4007,20 +4007,20 @@
      2
     ],
     [
-     "Casper",
+     "Wheatland",
      1
     ],
     [
-     "Robertson",
+     "Casper",
      1
     ]
    ],
-   "yesterday": 0
+   "yesterday": 1
   }
  },
  "windows": {
-  "last30": "the trailing 30 days ending December 5, 2026",
-  "last7": "the 7 days ending December 5, 2026",
-  "yesterday": "grants dated December 5, 2026 (the newest grant date in the FMCSA file)"
+  "last30": "the trailing 30 days ending December 6, 2026",
+  "last7": "the 7 days ending December 6, 2026",
+  "yesterday": "grants dated December 6, 2026 (the newest grant date in the FMCSA file)"
  }
 }
