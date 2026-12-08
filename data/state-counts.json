@@ -2,52 +2,52 @@
  "AK": {
   "grants30d": 2,
   "lapses30d": 0,
-  "renewals60d": 1
+  "renewals60d": 2
  },
  "AL": {
-  "grants30d": 69,
-  "lapses30d": 13,
-  "renewals60d": 77
+  "grants30d": 72,
+  "lapses30d": 15,
+  "renewals60d": 80
  },
  "AR": {
   "grants30d": 31,
-  "lapses30d": 15,
-  "renewals60d": 52
+  "lapses30d": 7,
+  "renewals60d": 53
  },
  "AZ": {
-  "grants30d": 105,
-  "lapses30d": 26,
-  "renewals60d": 132
+  "grants30d": 102,
+  "lapses30d": 14,
+  "renewals60d": 138
  },
  "CA": {
-  "grants30d": 488,
-  "lapses30d": 370,
-  "renewals60d": 1409
+  "grants30d": 492,
+  "lapses30d": 110,
+  "renewals60d": 1473
  },
  "CO": {
-  "grants30d": 69,
-  "lapses30d": 30,
-  "renewals60d": 100
+  "grants30d": 68,
+  "lapses30d": 9,
+  "renewals60d": 105
  },
  "CT": {
-  "grants30d": 60,
-  "lapses30d": 16,
-  "renewals60d": 63
+  "grants30d": 61,
+  "lapses30d": 7,
+  "renewals60d": 65
  },
  "DE": {
   "grants30d": 22,
-  "lapses30d": 5,
+  "lapses30d": 3,
   "renewals60d": 25
  },
  "FL": {
-  "grants30d": 365,
-  "lapses30d": 146,
-  "renewals60d": 571
+  "grants30d": 353,
+  "lapses30d": 87,
+  "renewals60d": 585
  },
  "GA": {
-  "grants30d": 205,
-  "lapses30d": 83,
-  "renewals60d": 249
+  "grants30d": 203,
+  "lapses30d": 41,
+  "renewals60d": 257
  },
  "HI": {
   "grants30d": 1,
@@ -55,198 +55,198 @@
   "renewals60d": 1
  },
  "IA": {
-  "grants30d": 49,
-  "lapses30d": 13,
-  "renewals60d": 72
+  "grants30d": 47,
+  "lapses30d": 4,
+  "renewals60d": 73
  },
  "ID": {
-  "grants30d": 25,
-  "lapses30d": 6,
+  "grants30d": 24,
+  "lapses30d": 2,
   "renewals60d": 39
  },
  "IL": {
-  "grants30d": 336,
-  "lapses30d": 137,
-  "renewals60d": 579
+  "grants30d": 328,
+  "lapses30d": 41,
+  "renewals60d": 598
  },
  "IN": {
-  "grants30d": 133,
-  "lapses30d": 67,
-  "renewals60d": 218
+  "grants30d": 131,
+  "lapses30d": 22,
+  "renewals60d": 224
  },
  "KS": {
-  "grants30d": 32,
-  "lapses30d": 12,
-  "renewals60d": 91
+  "grants30d": 30,
+  "lapses30d": 7,
+  "renewals60d": 92
  },
  "KY": {
   "grants30d": 63,
-  "lapses30d": 14,
-  "renewals60d": 90
+  "lapses30d": 12,
+  "renewals60d": 89
  },
  "LA": {
-  "grants30d": 22,
-  "lapses30d": 12,
-  "renewals60d": 35
+  "grants30d": 25,
+  "lapses30d": 3,
+  "renewals60d": 37
  },
  "MA": {
-  "grants30d": 57,
-  "lapses30d": 20,
-  "renewals60d": 58
+  "grants30d": 61,
+  "lapses30d": 14,
+  "renewals60d": 59
  },
  "MD": {
-  "grants30d": 96,
-  "lapses30d": 30,
-  "renewals60d": 93
+  "grants30d": 100,
+  "lapses30d": 16,
+  "renewals60d": 95
  },
  "ME": {
   "grants30d": 8,
-  "lapses30d": 3,
-  "renewals60d": 9
+  "lapses30d": 1,
+  "renewals60d": 8
  },
  "MI": {
-  "grants30d": 116,
-  "lapses30d": 40,
+  "grants30d": 113,
+  "lapses30d": 19,
   "renewals60d": 161
  },
  "MN": {
-  "grants30d": 110,
-  "lapses30d": 22,
-  "renewals60d": 155
+  "grants30d": 113,
+  "lapses30d": 16,
+  "renewals60d": 159
  },
  "MO": {
-  "grants30d": 75,
-  "lapses30d": 20,
-  "renewals60d": 124
+  "grants30d": 74,
+  "lapses30d": 14,
+  "renewals60d": 127
  },
  "MS": {
-  "grants30d": 52,
-  "lapses30d": 16,
-  "renewals60d": 57
+  "grants30d": 51,
+  "lapses30d": 6,
+  "renewals60d": 60
  },
  "MT": {
   "grants30d": 14,
-  "lapses30d": 2,
-  "renewals60d": 14
+  "lapses30d": 1,
+  "renewals60d": 15
  },
  "NC": {
-  "grants30d": 188,
-  "lapses30d": 268,
-  "renewals60d": 255
+  "grants30d": 189,
+  "lapses30d": 38,
+  "renewals60d": 259
  },
  "ND": {
   "grants30d": 17,
-  "lapses30d": 7,
-  "renewals60d": 31
+  "lapses30d": 2,
+  "renewals60d": 32
  },
  "NE": {
-  "grants30d": 36,
+  "grants30d": 38,
   "lapses30d": 6,
-  "renewals60d": 55
+  "renewals60d": 56
  },
  "NH": {
   "grants30d": 13,
-  "lapses30d": 3,
+  "lapses30d": 1,
   "renewals60d": 11
  },
  "NJ": {
-  "grants30d": 179,
-  "lapses30d": 57,
-  "renewals60d": 211
+  "grants30d": 178,
+  "lapses30d": 25,
+  "renewals60d": 218
  },
  "NM": {
-  "grants30d": 27,
-  "lapses30d": 5,
-  "renewals60d": 34
+  "grants30d": 26,
+  "lapses30d": 1,
+  "renewals60d": 35
  },
  "NV": {
-  "grants30d": 45,
-  "lapses30d": 23,
+  "grants30d": 43,
+  "lapses30d": 8,
   "renewals60d": 75
  },
  "NY": {
   "grants30d": 63,
-  "lapses30d": 50,
-  "renewals60d": 99
+  "lapses30d": 15,
+  "renewals60d": 105
  },
  "OH": {
-  "grants30d": 300,
-  "lapses30d": 101,
-  "renewals60d": 416
+  "grants30d": 301,
+  "lapses30d": 27,
+  "renewals60d": 428
  },
  "OK": {
   "grants30d": 46,
-  "lapses30d": 21,
-  "renewals60d": 69
+  "lapses30d": 14,
+  "renewals60d": 71
  },
  "OR": {
-  "grants30d": 39,
-  "lapses30d": 14,
-  "renewals60d": 73
+  "grants30d": 38,
+  "lapses30d": 3,
+  "renewals60d": 74
  },
  "PA": {
-  "grants30d": 274,
-  "lapses30d": 98,
-  "renewals60d": 398
+  "grants30d": 273,
+  "lapses30d": 37,
+  "renewals60d": 413
  },
  "RI": {
-  "grants30d": 12,
-  "lapses30d": 5,
+  "grants30d": 11,
+  "lapses30d": 3,
   "renewals60d": 10
  },
  "SC": {
   "grants30d": 82,
-  "lapses30d": 36,
+  "lapses30d": 18,
   "renewals60d": 98
  },
  "SD": {
-  "grants30d": 12,
-  "lapses30d": 6,
+  "grants30d": 13,
+  "lapses30d": 1,
   "renewals60d": 20
  },
  "TN": {
-  "grants30d": 117,
-  "lapses30d": 38,
-  "renewals60d": 118
+  "grants30d": 116,
+  "lapses30d": 22,
+  "renewals60d": 120
  },
  "TX": {
-  "grants30d": 621,
-  "lapses30d": 284,
-  "renewals60d": 1111
+  "grants30d": 620,
+  "lapses30d": 119,
+  "renewals60d": 1143
  },
  "UT": {
-  "grants30d": 46,
-  "lapses30d": 14,
+  "grants30d": 48,
+  "lapses30d": 7,
   "renewals60d": 86
  },
  "VA": {
-  "grants30d": 88,
-  "lapses30d": 34,
-  "renewals60d": 106
+  "grants30d": 92,
+  "lapses30d": 22,
+  "renewals60d": 109
  },
  "VT": {
   "grants30d": 2,
-  "lapses30d": 1,
+  "lapses30d": 0,
   "renewals60d": 4
  },
  "WA": {
-  "grants30d": 80,
-  "lapses30d": 36,
-  "renewals60d": 152
+  "grants30d": 81,
+  "lapses30d": 15,
+  "renewals60d": 158
  },
  "WI": {
-  "grants30d": 55,
-  "lapses30d": 15,
-  "renewals60d": 87
+  "grants30d": 57,
+  "lapses30d": 10,
+  "renewals60d": 90
  },
  "WV": {
-  "grants30d": 9,
-  "lapses30d": 5,
-  "renewals60d": 15
+  "grants30d": 7,
+  "lapses30d": 4,
+  "renewals60d": 14
  },
  "WY": {
   "grants30d": 17,
-  "lapses30d": 10,
+  "lapses30d": 6,
   "renewals60d": 22
  }
 }
