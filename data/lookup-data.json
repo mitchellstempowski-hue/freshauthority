@@ -8,7 +8,7 @@
  },
  "states": {
   "AK": {
-   "lapses30d": 0,
+   "lapses30d": 1,
    "last30": 2,
    "last7": 0,
    "name": "Alaska",
@@ -49,11 +49,11 @@
    "yesterday": 0
   },
   "AL": {
-   "lapses30d": 31,
+   "lapses30d": 33,
    "last30": 70,
    "last7": 15,
    "name": "Alabama",
-   "renewals60d": 78,
+   "renewals60d": 76,
    "sample": [
     {
      "cargo": "General Freight",
@@ -132,7 +132,7 @@
    "yesterday": 0
   },
   "AR": {
-   "lapses30d": 18,
+   "lapses30d": 17,
    "last30": 33,
    "last7": 11,
    "name": "Arkansas",
@@ -215,7 +215,7 @@
    "yesterday": 0
   },
   "AZ": {
-   "lapses30d": 42,
+   "lapses30d": 37,
    "last30": 100,
    "last7": 25,
    "name": "Arizona",
@@ -298,11 +298,11 @@
    "yesterday": 0
   },
   "CA": {
-   "lapses30d": 219,
+   "lapses30d": 232,
    "last30": 498,
    "last7": 111,
    "name": "California",
-   "renewals60d": 1484,
+   "renewals60d": 1456,
    "sample": [
     {
      "cargo": "General Freight",
@@ -381,11 +381,11 @@
    "yesterday": 3
   },
   "CO": {
-   "lapses30d": 34,
+   "lapses30d": 30,
    "last30": 72,
    "last7": 14,
    "name": "Colorado",
-   "renewals60d": 106,
+   "renewals60d": 105,
    "sample": [
     {
      "cargo": "",
@@ -464,11 +464,11 @@
    "yesterday": 0
   },
   "CT": {
-   "lapses30d": 16,
+   "lapses30d": 19,
    "last30": 62,
    "last7": 8,
    "name": "Connecticut",
-   "renewals60d": 65,
+   "renewals60d": 64,
    "sample": [
     {
      "cargo": "Metal Sheets/Coils; Machinery (Large); Beverages",
@@ -547,7 +547,7 @@
    "yesterday": 0
   },
   "DE": {
-   "lapses30d": 7,
+   "lapses30d": 4,
    "last30": 25,
    "last7": 8,
    "name": "Delaware",
@@ -630,11 +630,11 @@
    "yesterday": 0
   },
   "FL": {
-   "lapses30d": 205,
+   "lapses30d": 174,
    "last30": 359,
    "last7": 71,
    "name": "Florida",
-   "renewals60d": 592,
+   "renewals60d": 580,
    "sample": [
     {
      "cargo": "General Freight",
@@ -713,11 +713,11 @@
    "yesterday": 1
   },
   "GA": {
-   "lapses30d": 90,
+   "lapses30d": 91,
    "last30": 208,
    "last7": 38,
    "name": "Georgia",
-   "renewals60d": 265,
+   "renewals60d": 262,
    "sample": [
     {
      "cargo": "General Freight",
@@ -764,7 +764,7 @@
      "city": "Snellville",
      "email": "e\u2022\u2022\u2022@gmail.com",
      "granted": "Dec 8, 2026",
-     "insurer": "PROGRESSIVE EXPRESS INSURANCE COMPANY",
+     "insurer": "Universal Casualty Risk Retention Group, Inc",
      "name": "EQUALOADS TRUCKING COMPANY LLC",
      "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-6285",
      "trucks": "1"
@@ -823,7 +823,7 @@
    "yesterday": 0
   },
   "IA": {
-   "lapses30d": 18,
+   "lapses30d": 15,
    "last30": 48,
    "last7": 10,
    "name": "Iowa",
@@ -906,7 +906,7 @@
    "yesterday": 0
   },
   "ID": {
-   "lapses30d": 13,
+   "lapses30d": 12,
    "last30": 27,
    "last7": 9,
    "name": "Idaho",
@@ -989,11 +989,11 @@
    "yesterday": 1
   },
   "IL": {
-   "lapses30d": 93,
+   "lapses30d": 100,
    "last30": 330,
    "last7": 73,
    "name": "Illinois",
-   "renewals60d": 601,
+   "renewals60d": 593,
    "sample": [
     {
      "cargo": "General Freight",
@@ -1072,11 +1072,11 @@
    "yesterday": 2
   },
   "IN": {
-   "lapses30d": 60,
+   "lapses30d": 55,
    "last30": 132,
    "last7": 24,
    "name": "Indiana",
-   "renewals60d": 226,
+   "renewals60d": 219,
    "sample": [
     {
      "cargo": "General Freight; Drive/Tow Vehicles",
@@ -1155,11 +1155,11 @@
    "yesterday": 1
   },
   "KS": {
-   "lapses30d": 18,
+   "lapses30d": 17,
    "last30": 30,
    "last7": 5,
    "name": "Kansas",
-   "renewals60d": 93,
+   "renewals60d": 92,
    "sample": [
     {
      "cargo": "Beverages",
@@ -1238,11 +1238,11 @@
    "yesterday": 1
   },
   "KY": {
-   "lapses30d": 28,
+   "lapses30d": 21,
    "last30": 67,
    "last7": 14,
    "name": "Kentucky",
-   "renewals60d": 86,
+   "renewals60d": 87,
    "sample": [
     {
      "cargo": "Building Materials; U.S. Mail; Construction; Other",
@@ -1321,7 +1321,7 @@
    "yesterday": 0
   },
   "LA": {
-   "lapses30d": 15,
+   "lapses30d": 16,
    "last30": 27,
    "last7": 7,
    "name": "Louisiana",
@@ -1404,7 +1404,7 @@
    "yesterday": 0
   },
   "MA": {
-   "lapses30d": 22,
+   "lapses30d": 20,
    "last30": 58,
    "last7": 10,
    "name": "Massachusetts",
@@ -1487,7 +1487,7 @@
    "yesterday": 0
   },
   "MD": {
-   "lapses30d": 50,
+   "lapses30d": 38,
    "last30": 102,
    "last7": 24,
    "name": "Maryland",
@@ -1653,7 +1653,7 @@
    "yesterday": 0
   },
   "MI": {
-   "lapses30d": 45,
+   "lapses30d": 36,
    "last30": 112,
    "last7": 25,
    "name": "Michigan",
@@ -1736,11 +1736,11 @@
    "yesterday": 0
   },
   "MN": {
-   "lapses30d": 32,
+   "lapses30d": 30,
    "last30": 119,
    "last7": 29,
    "name": "Minnesota",
-   "renewals60d": 164,
+   "renewals60d": 163,
    "sample": [
     {
      "cargo": "General Freight",
@@ -1819,7 +1819,7 @@
    "yesterday": 1
   },
   "MO": {
-   "lapses30d": 29,
+   "lapses30d": 30,
    "last30": 75,
    "last7": 17,
    "name": "Missouri",
@@ -1902,11 +1902,11 @@
    "yesterday": 0
   },
   "MS": {
-   "lapses30d": 26,
+   "lapses30d": 23,
    "last30": 53,
    "last7": 12,
    "name": "Mississippi",
-   "renewals60d": 61,
+   "renewals60d": 60,
    "sample": [
     {
      "cargo": "Motor Vehicles",
@@ -1985,7 +1985,7 @@
    "yesterday": 1
   },
   "MT": {
-   "lapses30d": 4,
+   "lapses30d": 3,
    "last30": 13,
    "last7": 3,
    "name": "Montana",
@@ -2016,7 +2016,7 @@
      "city": "Thompson Falls",
      "email": "c\u2022\u2022\u2022@gmail.com",
      "granted": "Dec 4, 2026",
-     "insurer": "Great West Casualty Co",
+     "insurer": "UNITED FINANCIAL CASUALTY COMPANY",
      "name": "Dustin Carter",
      "phone": "(\u2022\u2022\u2022) \u2022\u2022\u2022-5963",
      "trucks": "2"
@@ -2068,11 +2068,11 @@
    "yesterday": 0
   },
   "NC": {
-   "lapses30d": 82,
+   "lapses30d": 90,
    "last30": 188,
    "last7": 43,
    "name": "North Carolina",
-   "renewals60d": 260,
+   "renewals60d": 256,
    "sample": [
     {
      "cargo": "General Freight",
@@ -2151,7 +2151,7 @@
    "yesterday": 1
   },
   "ND": {
-   "lapses30d": 9,
+   "lapses30d": 7,
    "last30": 17,
    "last7": 4,
    "name": "North Dakota",
@@ -2234,7 +2234,7 @@
    "yesterday": 0
   },
   "NE": {
-   "lapses30d": 18,
+   "lapses30d": 11,
    "last30": 40,
    "last7": 14,
    "name": "Nebraska",
@@ -2317,7 +2317,7 @@
    "yesterday": 0
   },
   "NH": {
-   "lapses30d": 4,
+   "lapses30d": 5,
    "last30": 12,
    "last7": 3,
    "name": "New Hampshire",
@@ -2404,7 +2404,7 @@
    "last30": 180,
    "last7": 36,
    "name": "New Jersey",
-   "renewals60d": 220,
+   "renewals60d": 218,
    "sample": [
     {
      "cargo": "General Freight",
@@ -2483,7 +2483,7 @@
    "yesterday": 1
   },
   "NM": {
-   "lapses30d": 14,
+   "lapses30d": 13,
    "last30": 28,
    "last7": 4,
    "name": "New Mexico",
@@ -2566,7 +2566,7 @@
    "yesterday": 1
   },
   "NV": {
-   "lapses30d": 20,
+   "lapses30d": 18,
    "last30": 41,
    "last7": 7,
    "name": "Nevada",
@@ -2649,11 +2649,11 @@
    "yesterday": 1
   },
   "NY": {
-   "lapses30d": 34,
+   "lapses30d": 32,
    "last30": 68,
    "last7": 16,
    "name": "New York",
-   "renewals60d": 104,
+   "renewals60d": 103,
    "sample": [
     {
      "cargo": "Building Materials; Construction",
@@ -2732,11 +2732,11 @@
    "yesterday": 2
   },
   "OH": {
-   "lapses30d": 88,
+   "lapses30d": 83,
    "last30": 321,
    "last7": 80,
    "name": "Ohio",
-   "renewals60d": 433,
+   "renewals60d": 422,
    "sample": [
     {
      "cargo": "General Freight; Other",
@@ -2815,7 +2815,7 @@
    "yesterday": 0
   },
   "OK": {
-   "lapses30d": 37,
+   "lapses30d": 43,
    "last30": 53,
    "last7": 19,
    "name": "Oklahoma",
@@ -2898,11 +2898,11 @@
    "yesterday": 1
   },
   "OR": {
-   "lapses30d": 15,
+   "lapses30d": 13,
    "last30": 39,
    "last7": 9,
    "name": "Oregon",
-   "renewals60d": 78,
+   "renewals60d": 76,
    "sample": [
     {
      "cargo": "General Freight; Logs/Poles/Beams; Building Materials; Machinery (Large); Construction",
@@ -2981,11 +2981,11 @@
    "yesterday": 0
   },
   "PA": {
-   "lapses30d": 85,
+   "lapses30d": 86,
    "last30": 281,
    "last7": 63,
    "name": "Pennsylvania",
-   "renewals60d": 425,
+   "renewals60d": 420,
    "sample": [
     {
      "cargo": "General Freight",
@@ -3064,7 +3064,7 @@
    "yesterday": 1
   },
   "RI": {
-   "lapses30d": 5,
+   "lapses30d": 3,
    "last30": 12,
    "last7": 3,
    "name": "Rhode Island",
@@ -3147,11 +3147,11 @@
    "yesterday": 0
   },
   "SC": {
-   "lapses30d": 34,
+   "lapses30d": 30,
    "last30": 87,
    "last7": 15,
    "name": "South Carolina",
-   "renewals60d": 95,
+   "renewals60d": 96,
    "sample": [
     {
      "cargo": "General Freight",
@@ -3230,7 +3230,7 @@
    "yesterday": 0
   },
   "SD": {
-   "lapses30d": 8,
+   "lapses30d": 7,
    "last30": 11,
    "last7": 2,
    "name": "South Dakota",
@@ -3313,11 +3313,11 @@
    "yesterday": 0
   },
   "TN": {
-   "lapses30d": 53,
+   "lapses30d": 48,
    "last30": 118,
    "last7": 24,
    "name": "Tennessee",
-   "renewals60d": 119,
+   "renewals60d": 116,
    "sample": [
     {
      "cargo": "General Freight; Household Goods",
@@ -3396,11 +3396,11 @@
    "yesterday": 0
   },
   "TX": {
-   "lapses30d": 295,
+   "lapses30d": 279,
    "last30": 630,
    "last7": 128,
    "name": "Texas",
-   "renewals60d": 1159,
+   "renewals60d": 1143,
    "sample": [
     {
      "cargo": "General Freight",
@@ -3562,11 +3562,11 @@
    "yesterday": 0
   },
   "VA": {
-   "lapses30d": 51,
+   "lapses30d": 50,
    "last30": 101,
    "last7": 30,
    "name": "Virginia",
-   "renewals60d": 115,
+   "renewals60d": 114,
    "sample": [
     {
      "cargo": "Motor Vehicles; Drive/Tow Vehicles",
@@ -3645,7 +3645,7 @@
    "yesterday": 0
   },
   "VT": {
-   "lapses30d": 0,
+   "lapses30d": 3,
    "last30": 3,
    "last7": 1,
    "name": "Vermont",
@@ -3700,11 +3700,11 @@
    "yesterday": 0
   },
   "WA": {
-   "lapses30d": 37,
+   "lapses30d": 39,
    "last30": 83,
    "last7": 21,
    "name": "Washington",
-   "renewals60d": 157,
+   "renewals60d": 156,
    "sample": [
     {
      "cargo": "General Freight; Intermodal Containers",
@@ -3783,11 +3783,11 @@
    "yesterday": 0
   },
   "WI": {
-   "lapses30d": 23,
+   "lapses30d": 16,
    "last30": 54,
    "last7": 12,
    "name": "Wisconsin",
-   "renewals60d": 91,
+   "renewals60d": 90,
    "sample": [
     {
      "cargo": "General Freight",
@@ -3949,7 +3949,7 @@
    "yesterday": 0
   },
   "WY": {
-   "lapses30d": 9,
+   "lapses30d": 12,
    "last30": 17,
    "last7": 2,
    "name": "Wyoming",
